@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T05:29:09.920717+00:00",
+  "last_updated": "2026-12-07T05:51:49.537928+00:00",
   "ai_active": false,
   "executive_brief": {
     "headline": "Systems Dynamics of Global Shared Fleet Operations & Curb Economies",
@@ -34,6 +34,19 @@
       "category": "Singapore P2P",
       "ai_summary": "ComfortDelGro sets sights on major overseas transport contracts to drive growth&nbsp;&nbsp;The Business Times",
       "sentiment": "Positive",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lX3NfOTcyb2NybUpldHNVOWV2MlJYa1R0elRhcWl1VGhkQ1NFQ2lrTkpISHJ1d1NqNWVjMXp0bGV2Y3dLN2JTMmdkem94WHNvNEZKTUpB?oc=5",
+      "published_at": "2026-12-05T16:59:08",
+      "snippet": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "category": "Singapore P2P",
+      "ai_summary": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance Singapore",
+      "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
       ]
@@ -85,19 +98,6 @@
       }
     },
     {
-      "title": "Grab Full House Mission: Holland Village serves up flavours old and new",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVhMM0hkVUlwRmxydjh6dEJxVWh1aVJrNHRha2c5WUg2RzVYZjUxMVZVVG5nREZRMzRvd281UGFnSEJoa0F3QXowN2hscnNwSGlqZWRIX1V3ZkRXVm9VR0NzbDVzdXhaX0V0UmM4WjBHaGN6dHV6OXQ1ZHBNTTlQd01R?oc=5",
-      "published_at": "2026-12-04T11:48:35",
-      "snippet": "Grab Full House Mission: Holland Village serves up flavours old and new&nbsp;&nbsp;HungryGoWhere",
-      "source": "HungryGoWhere",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab Full House Mission: Holland Village serves up flavours old and new&nbsp;&nbsp;HungryGoWhere",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWU9wcGZfbWt6YVNNNzJjUXIyR2UxeENoUkIycTIyZlJvRTNtVTA4eU5jWWgyYl80bGNlQ1hCcVJCUTNtQ0JZQ2diRW1YdldlWm9Ja0RUc1dvX2h0N0hxUjRXcWs2czg4ODBreGxma0lMYzFUa3FsZ2JXQm5lTHllZ2RWTF9PUlVObVpCX3htdWtJdEkwd3psT1RmTkZrVjJ6TVNxOGRMSjdIbkN3S0FKRnVR?oc=5",
       "published_at": "2026-12-04T07:20:00",
@@ -105,19 +105,6 @@
       "source": "The Straits Times",
       "category": "Singapore P2P",
       "ai_summary": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;The Straits Times",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lX3NfOTcyb2NybUpldHNVOWV2MlJYa1R0elRhcWl1VGhkQ1NFQ2lrTkpISHJ1d1NqNWVjMXp0bGV2Y3dLN2JTMmdkem94WHNvNEZKTUpB?oc=5",
-      "published_at": "2026-12-04T06:37:26",
-      "snippet": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance Singapore",
-      "source": "Yahoo Finance Singapore",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance Singapore",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -148,6 +135,21 @@
       "tags": [
         "Regulation",
         "AV Fleet"
+      ]
+    },
+    {
+      "title": "Seven autonomous vehicle incidents flagged in LTA’s first report on safety and deployment",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEFOdklmXzNXdndXRnJZQnNrZnJNT3lUQ1JNeFlqa2NyNkNtNTJQWmJ0TWppWW9NbHNTNGFQNThxMUFYWEtvdUxUQllWUUd0ZmJZYUxXUHJhb2FwLTNqM1hTcUxzM2lDQkpaaWs5ay1HV0pqVDBydlFKa1dCTzl2SjNHN0lQZjJVMHNKTUkxa3pfc292QlIzZFJidWZuTVlnWnBUaUpyRQ?oc=5",
+      "published_at": "2026-12-04T02:00:00",
+      "snippet": "Seven autonomous vehicle incidents flagged in LTA’s first report on safety and deployment&nbsp;&nbsp;CNA",
+      "source": "CNA",
+      "category": "Singapore P2P",
+      "ai_summary": "Seven autonomous vehicle incidents flagged in LTA’s first report on safety and deployment&nbsp;&nbsp;CNA",
+      "sentiment": "Neutral",
+      "tags": [
+        "Regulation",
+        "AV Fleet",
+        "Electrification"
       ]
     },
     {
@@ -255,19 +257,6 @@
       ]
     },
     {
-      "title": "ComfortDelGro’s Zig Signs Singapore’s First Platform Worker Collective Agreements",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEt0TTNQVlI5ZW9COElpRVEwNVFnN2EwSmptUnZIWXFNNTczRExsQ211M3J4VlNNczdPV2hCcHllMVZqbUt4Wk84YTB5VXhUWE9tNXIwZzI3NTltN3dVYzB1S3dfVVhrQll0enhPNXg2OHFSaWo2OWZBdC1iRVdXdnhha2h2VzBmMGZUbFFLcXRVZDVWTGRYckNRSEhNVzVLdkZvQVZ6QmVKejFsczVxRWg3WQ?oc=5",
-      "published_at": "2026-11-30T07:02:51",
-      "snippet": "ComfortDelGro’s Zig Signs Singapore’s First Platform Worker Collective Agreements&nbsp;&nbsp;World Business Outlook",
-      "source": "World Business Outlook",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro’s Zig Signs Singapore’s First Platform Worker Collective Agreements&nbsp;&nbsp;World Business Outlook",
-      "sentiment": "Neutral",
-      "tags": [
-        "Labor Elasticity"
-      ]
-    },
-    {
       "title": "Grab helps Singapore small businesses tackle automation barriers",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcExGbWZGWEgwMTNsOGVET2M2SnVyWXRMa3pSd09zYl9HTGpoS18tWnBCcVdicTljaEhpT0psU0pDcnVDQWVVU3Uyc055S2pmZWZsVkl2cTJvMUdzcG92OE9KcGdrb1VBZlV3Mm93Mmo2eEdiTjVYSWNxdl9CUnh3MENvSjFfeUh2ZmxMZ2tjY2VJcHZoLWo4RVI0eC1ESmcxMTU4?oc=5",
       "published_at": "2026-11-30T02:24:24",
@@ -307,6 +296,19 @@
       ]
     },
     {
+      "title": "Review: AMEX KrisFlyer Credit Card",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51OGlMYkFiOHpfeGk3b1F6QzhBLUx4Mi12UmNLa1dyVjdXcG1ZU0ZGYVZjTTdYR3cxM1pjOFBMaTd3Yjlwb3Z1OEZCNF82ZkY3ck5sbFprTjJPUTRvWEUtRmRSVzBWY2ozNjBuWm1LZzVpcnZy?oc=5",
+      "published_at": "2026-11-28T08:00:00",
+      "snippet": "Review: AMEX KrisFlyer Credit Card&nbsp;&nbsp;The MileLion",
+      "source": "The MileLion",
+      "category": "Singapore P2P",
+      "ai_summary": "Review: AMEX KrisFlyer Credit Card&nbsp;&nbsp;The MileLion",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
       "title": "Long Beach Uber and Lyft Accident Lawyer | 2026 Rules",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0gzSGw3cVAzMkhpVWNtZkRyZFg2MXU5cGZwbGpWVmJYWWFuS19WV1p5SERzZ3cyMV9FZkV2RDRsT0dRZS1nMmRGdlZsaDE3TVRUejFtYTQwNXZ1Y0cxczRGcjRFZGV6UUFKWnkycWYtcXJfQXVYWThJckRSRDFqOFRkSEVNbFVwUFBUU0hiWWtLdw?oc=5",
       "published_at": "2026-11-28T08:00:00",
@@ -317,19 +319,6 @@
       "sentiment": "Negative",
       "tags": [
         "Regulation",
-        "Electrification"
-      ]
-    },
-    {
-      "title": "Review: AMEX KrisFlyer Credit Card",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51OGlMYkFiOHpfeGk3b1F6QzhBLUx4Mi12UmNLa1dyVjdXcG1ZU0ZGYVZjTTdYR3cxM1pjOFBMaTd3Yjlwb3Z1OEZCNF82ZkY3ck5sbFprTjJPUTRvWEUtRmRSVzBWY2ozNjBuWm1LZzVpcnZy?oc=5",
-      "published_at": "2026-11-28T03:00:26",
-      "snippet": "Review: AMEX KrisFlyer Credit Card&nbsp;&nbsp;The MileLion",
-      "source": "The MileLion",
-      "category": "Singapore P2P",
-      "ai_summary": "Review: AMEX KrisFlyer Credit Card&nbsp;&nbsp;The MileLion",
-      "sentiment": "Neutral",
-      "tags": [
         "Electrification"
       ]
     },
@@ -347,22 +336,35 @@
       ]
     },
     {
-      "title": "Tada car breaks down mid-journey, leaving woman stranded on expressway, Singapore News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1RpQm5nNTByZmtkTWVLUXE5OEtuSkxLREhsX1BRdFN1MDBQQVRXTDctUmQyX2xFRlgzQThzZU5hejEzV3dub1ZRTTBiU1dHWmI4czdrbEdkbHZmWjF5c3F3ZVNVRldaSDRzSS1BOThfeHBjaXJYazdqTzE5LTNfdXhlc00ta1VF?oc=5",
-      "published_at": "2026-11-27T11:00:00",
-      "snippet": "Tada car breaks down mid-journey, leaving woman stranded on expressway, Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
+      "title": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3lhS2FwckZKOXZlem4zaC1ENkJ5dTVrcVA2b0s2SVIxNHdIOXBOb09IakJYV3l0LTU0c2NVODZHdnJBWFctSTR1SWZLeHFDbU4wdXdKX3hHd2U0ZFhDZFVueVg3dmlEbmx1aGllenZwUzU1T2htZEFhTDJKZWMtZU9Sd2puMDBwSXdYSg?oc=5",
+      "published_at": "2026-11-27T11:01:30",
+      "snippet": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts&nbsp;&nbsp;Yahoo News Singapore",
+      "source": "Yahoo News Singapore",
       "category": "Singapore P2P",
-      "ai_summary": "Tada car breaks down mid-journey, leaving woman stranded on expressway, Singapore News&nbsp;&nbsp;AsiaOne.com",
+      "ai_summary": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts&nbsp;&nbsp;Yahoo News Singapore",
       "sentiment": "Neutral",
       "tags": [
-        "Shared Mobility"
+        "Labor Elasticity"
+      ]
+    },
+    {
+      "title": "ComfortDelGro to consult associations before changing fares, commissions or rentals for drivers under new agreement",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWl9EUmd6ZHZaR0RCMENDNF9GSlNKVjFzRkFTUE5mZzcwc09zOTNhWTFZVGtaMXdKUEM4REdRUkxybnlidmJ6WER0VWQ4VzNyTUtwbGV4MGtVVlUwU1BZelU5TzNSdWYxcGtHQnJ2R3dNeXhYclR5c2w3d1M0YnpicHNWRHdRbWhfdU1yLTN5OFJzQWVqWDUxZi1MRTVpRFY4azRyRC1GZXhmbERWUTRrUzNqa0tXRU5MNXR1VjI0MmlpRC1hOTZUbmlNd1U5MEFHMHVEZll2OUlXOVE?oc=5",
+      "published_at": "2026-11-27T10:00:00",
+      "snippet": "ComfortDelGro to consult associations before changing fares, commissions or rentals for drivers under new agreement&nbsp;&nbsp;The Business Times",
+      "source": "The Business Times",
+      "category": "Singapore P2P",
+      "ai_summary": "ComfortDelGro to consult associations before changing fares, commissions or rentals for drivers under new agreement&nbsp;&nbsp;The Business Times",
+      "sentiment": "Neutral",
+      "tags": [
+        "Labor Elasticity"
       ]
     },
     {
       "title": "ComfortDelGro’s Zig signs Singapore’s first collective agreements for platform workers",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeThpUVBScUxhS0JwS1RGQV9nVUR6OERMSGFNTTY4UkZwbTZITmcxWnVmOTZWUGljZjE1SkVEeUVrNFphNTNJTEFoVXZaRG5JSlJXRGVoSlZoWUl4QnJKajZWQ0JfeDBJZlJ4UDhUTnVpYkdzWlJXVllLLWJoNUhneGVQWGxZNzZfUVprdFNkZDBxOGxZOW9vWGNkREFRaVY1TGtvMnFtVk1HanRweDNudWNGSFlpUlc1dmN3aG9n?oc=5",
-      "published_at": "2026-11-27T10:08:49",
+      "published_at": "2026-11-27T08:00:00",
       "snippet": "ComfortDelGro’s Zig signs Singapore’s first collective agreements for platform workers&nbsp;&nbsp;NTUC UPortal",
       "source": "NTUC UPortal",
       "category": "Singapore P2P",
@@ -370,32 +372,6 @@
       "sentiment": "Neutral",
       "tags": [
         "Labor Elasticity"
-      ]
-    },
-    {
-      "title": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY052Nk4zNnlGeEgyMk02MzRwUHp5S2xSdzVGX0RsZWF2TllqUXBqN3JaRDZTZER4TGZSTldhbFZRUXlURlp1OXQwM1JUMndoMUtwUzlaWlc1Y1BUa0JJd2haSF9NVW1QTUczbkZzYVl4VnNDREhxZC1wUGl3SnJDR0FiWnltLVlnUnJQRkpxR2Y4cjd4YktXVjRrYVhHTEc1X1l6ZlAzYjZiQWpxSHYzVnlBUUgwODJZR0swcVhQS2M0eUFVSldnWEJaSUFrdW9EcnUtVkZ3?oc=5",
-      "published_at": "2026-11-27T08:00:00",
-      "snippet": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts&nbsp;&nbsp;The Straits Times",
-      "source": "The Straits Times",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro to consult unions before changing fares, commissions, rentals for drivers under pacts&nbsp;&nbsp;The Straits Times",
-      "sentiment": "Neutral",
-      "tags": [
-        "Labor Elasticity"
-      ]
-    },
-    {
-      "title": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1AtOFdFT3dONXEzVmdtUmV0Qk5NeFBvMjdjencwVlQ2WGVDcko3M1c1NWlfV0N2SHdRRUUzckJKRW03cTJkWUtkX0ZEdDRZR3Z0WFJXNEhqajJweDVTYmN5Y3YtOU9YLXVUY3EwNmhzOTlvaGwxQVFFZGxyc3VTZ29pN2FlMWh5b3hxc21UakVZRlVFRTdiQUFHOXZISnY2OFRnaHAxX2hYZ1pDMmlsMG5QcHpSSFBBVWdWSThDOThCdS1qTS0zbEM4eUFnaWJ3bmlnRw?oc=5",
-      "published_at": "2026-11-24T14:48:27",
-      "snippet": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection&nbsp;&nbsp;联合早报",
-      "source": "联合早报",
-      "category": "Singapore P2P",
-      "ai_summary": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection&nbsp;&nbsp;联合早报",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
       ]
     },
     {
@@ -419,6 +395,19 @@
       "source": "Yahoo News Singapore",
       "category": "Singapore P2P",
       "ai_summary": "Car Lite, GetGo and Tribecar become first CaseTrust-certified car-sharing operators&nbsp;&nbsp;Yahoo News Singapore",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1AtOFdFT3dONXEzVmdtUmV0Qk5NeFBvMjdjencwVlQ2WGVDcko3M1c1NWlfV0N2SHdRRUUzckJKRW03cTJkWUtkX0ZEdDRZR3Z0WFJXNEhqajJweDVTYmN5Y3YtOU9YLXVUY3EwNmhzOTlvaGwxQVFFZGxyc3VTZ29pN2FlMWh5b3hxc21UakVZRlVFRTdiQUFHOXZISnY2OFRnaHAxX2hYZ1pDMmlsMG5QcHpSSFBBVWdWSThDOThCdS1qTS0zbEM4eUFnaWJ3bmlnRw?oc=5",
+      "published_at": "2026-11-24T08:00:00",
+      "snippet": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection&nbsp;&nbsp;联合早报",
+      "source": "联合早报",
+      "category": "Singapore P2P",
+      "ai_summary": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection&nbsp;&nbsp;联合早报",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -608,19 +597,6 @@
       ]
     },
     {
-      "title": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1lhdnQtMHF3aWNLOFoxd3RSNndiLWVDU093bjgtaXBRNFI2NU45cHc1MnY0a1pzVXFDMFRZcDd6RG5qQ2NJMVhITUZNWnQ3M0VNcmZmTHNyejFSSWNYemVLcXZJdEM4MjhTWUpuYjdCUzB6ajFLZV85UVhqWk9lRHBoenBjdw?oc=5",
-      "published_at": "2026-11-17T08:00:00",
-      "snippet": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "ComfortDelGro To Offer Singapore-Johor Cross Border Taxi Via Zig App From Nov 23",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVJ4c2lmUjdUZlhKQ3Fpd2dqY1JNYzRkVlB6Vm1BYURUMVRuUUlPT0F4aG1uUU11dnFudEhwWjF6V3RhTXg5aWw0SHI2Nm9SN2JyMlNSWUtwTFptenBsM2RjVUZidk5VVV90XzJUUnZrVndWS3hnUlU2dUsyRHhvRlZIYUJmWVpQdjRPdEFlU1o4V3NEbWdKTGw5Wm9VUnpWa2pHaFdEZE9PelFCRjg5RlRnR2Vnc3BveERPOVN5SGlVb2s?oc=5",
       "published_at": "2026-11-17T08:00:00",
@@ -654,6 +630,19 @@
       "source": "McAfee",
       "category": "Global P2P",
       "ai_summary": "Uber Data Breach: Cyberscout Letter & Next Steps&nbsp;&nbsp;McAfee",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX1lhdnQtMHF3aWNLOFoxd3RSNndiLWVDU093bjgtaXBRNFI2NU45cHc1MnY0a1pzVXFDMFRZcDd6RG5qQ2NJMVhITUZNWnQ3M0VNcmZmTHNyejFSSWNYemVLcXZJdEM4MjhTWUpuYjdCUzB6ajFLZV85UVhqWk9lRHBoenBjdw?oc=5",
+      "published_at": "2026-11-16T08:00:00",
+      "snippet": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News&nbsp;&nbsp;AsiaOne",
+      "source": "AsiaOne",
+      "category": "Singapore P2P",
+      "ai_summary": "ComfortDelGro to offer cross-border taxi rides around the clock to JB from Nov 23, Singapore News&nbsp;&nbsp;AsiaOne",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -759,6 +748,19 @@
       "source": "Disability Scoop",
       "category": "Global P2P",
       "ai_summary": "Justice Department Sues Lyft For Disability Discrimination&nbsp;&nbsp;Disability Scoop",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "SoftBank, Grab, Petros Plan $1 Billion AI Buildout in Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQelJIRkJaaEF1bGJ3T3N2OFFZNWZvYUlQU2JNSmE5aUhsdVo0ZjFuNmNYbmZIcGtudC1OZzZyVmZoY1JkSTI2LV9fRDVFdnVqeEpQNkhwVWJpVW80YkgzU18zc2Ffc3M0YVFBa0NpZkRLbVJ2T3FGT1dyU3ByN2xaY0d3?oc=5",
+      "published_at": "2026-11-10T08:00:00",
+      "snippet": "SoftBank, Grab, Petros Plan $1 Billion AI Buildout in Malaysia&nbsp;&nbsp;Yahoo Finance Singapore",
+      "source": "Yahoo Finance Singapore",
+      "category": "Singapore P2P",
+      "ai_summary": "SoftBank, Grab, Petros Plan $1 Billion AI Buildout in Malaysia&nbsp;&nbsp;Yahoo Finance Singapore",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -889,20 +891,6 @@
       ]
     },
     {
-      "title": "Tada Enters Singapore Driverless Minibus Trial Starting In Early 2027",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFJZbnFIY0E3ZUtiUV9FYWs3NnZqOU1MV1o3a0lUV1FxTllta3FndUw4TWQyRE05el9DUkEtXzlWdTFrdmtoSnViT0tOZkRQNmtBSEQ1bjRreFVyYm1JSU5YYjZSeXJTcTEtTTlQeE01N29UT2VTZ203RW00cmFZbkg3N2tRdGk1a2k5OXZoUHB4LU9qYXBLbQ?oc=5",
-      "published_at": "2026-11-08T08:00:00",
-      "snippet": "Tada Enters Singapore Driverless Minibus Trial Starting In Early 2027&nbsp;&nbsp;Retail News Asia",
-      "source": "Retail News Asia",
-      "category": "Singapore P2P",
-      "ai_summary": "Tada Enters Singapore Driverless Minibus Trial Starting In Early 2027&nbsp;&nbsp;Retail News Asia",
-      "sentiment": "Neutral",
-      "tags": [
-        "AV Fleet",
-        "Labor Elasticity"
-      ]
-    },
-    {
       "title": "LTA directs Grab to pause some AV testing after near miss with schoolgirl in Punggol",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMk85UUxFZVB0T0IteGFURWJYVmNKZzJjMGxIcFFnZ2dBTmdGdl9ZWFFZTjhWOExEaFZXdjZYdFdFV05vaUJtNXcydkM1ZHBkR05nX01wcmdCbFpFYVlVZFZoT1d4S1NBd3EzWkkxejd0RElkcDR4THIzdmVsUy1kMEJYdS1rTmFra2VfdzBERURPMWVkRnU2VjFJNUpMN0gzRDlLYnNTaXlSZVRUZG9rVExB?oc=5",
       "published_at": "2026-11-07T08:00:00",
@@ -939,20 +927,6 @@
       "sentiment": "Neutral",
       "tags": [
         "AV Fleet"
-      ]
-    },
-    {
-      "title": "Grab reviewing incident after autonomous shuttle fails to give way to woman, child at Punggol crossing",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlpQcWRpb2FVWHZXUkNxRU5mYlhhS0NobFdpU3RVSGlad3NSSlZqTmhNendTU0d2R0hsRjA5WWNkTnhZYTl4bDVFVjNUaktaYWxDVUhMdGZ1M2p5Yy1zN0xDYVVHcGdUc2EtWENYWTJReXlsV2xsYWtqRDNFcmY5cHdnUk91QVpjUkZINWNn?oc=5",
-      "published_at": "2026-11-06T08:00:00",
-      "snippet": "Grab reviewing incident after autonomous shuttle fails to give way to woman, child at Punggol crossing&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab reviewing incident after autonomous shuttle fails to give way to woman, child at Punggol crossing&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "AV Fleet",
-        "Electrification"
       ]
     },
     {
@@ -1093,6 +1067,32 @@
       "tags": [
         "Electrification",
         "Labor Elasticity"
+      ]
+    },
+    {
+      "title": "Grab Q3 net profit rises 5% YoY to $18m",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGYnEtZG5pcWgxZkw1UlFQcHo0a1JQOGMwTUF6R1prWm4wd1BkQnpqMGd1Yi1iRHZWRGxVa1JzZVo1RUlsMFo3UmNUWlJtTHJUS1ZCcXgxYVV3ZnZKYWJaMjFreV82ZzZOWnc?oc=5",
+      "published_at": "2026-11-03T08:00:00",
+      "snippet": "Grab Q3 net profit rises 5% YoY to $18m&nbsp;&nbsp;Singapore Business Review",
+      "source": "Singapore Business Review",
+      "category": "Singapore P2P",
+      "ai_summary": "Grab Q3 net profit rises 5% YoY to $18m&nbsp;&nbsp;Singapore Business Review",
+      "sentiment": "Positive",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
+      "title": "Singapore's Grab raises sales, earnings forecasts on rising ride demand",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NV1FwWlF2REFPMUZOdGw5TENuazdvQVJEQ0RSeGladW1LZW9ZSHVxSWU3RmV1TkJzc2Rpd2QyU2h1ZXdCZTNXa05BX2Y0NnVr?oc=5",
+      "published_at": "2026-11-03T08:00:00",
+      "snippet": "Singapore's Grab raises sales, earnings forecasts on rising ride demand&nbsp;&nbsp;The Edge Malaysia",
+      "source": "The Edge Malaysia",
+      "category": "Singapore P2P",
+      "ai_summary": "Singapore's Grab raises sales, earnings forecasts on rising ride demand&nbsp;&nbsp;The Edge Malaysia",
+      "sentiment": "Positive",
+      "tags": [
+        "Shared Mobility"
       ]
     }
   ]
