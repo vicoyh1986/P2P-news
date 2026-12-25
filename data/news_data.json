@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:39:22.484357+00:00",
+  "last_updated": "2026-12-25T04:20:16.956740+00:00",
   "ai_active": false,
   "executive_brief": {
     "headline": "Systems Dynamics of Global Shared Fleet Operations & Curb Economies",
@@ -26,6 +26,32 @@
   },
   "articles": [
     {
+      "title": "ComfortDelGro's Zig to increase platform fee from Jan 1",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcVVoUGwxaUM2cVNYT0NiYWFkT0RDZ1lFZzV0YnRLSHNBMlRjM1dKeTZDVWgtT1hFQTdITF9XejFBb09kQVRaLU8wZUZNekpaYXYtR2JNQUx3a0hHOGRaOXh6NHpRdWRUVHhOMnZmNVNOUU5VbGJZSDFIOWRKNGJSR3lIQTJQd0FnYnp5UktnNzE3MVU1Q3VvNk9mczE?oc=5",
+      "published_at": "2026-12-24T12:22:00",
+      "snippet": "ComfortDelGro's Zig to increase platform fee from Jan 1&nbsp;&nbsp;CNA",
+      "source": "CNA",
+      "category": "Singapore P2P",
+      "ai_summary": "ComfortDelGro's Zig to increase platform fee from Jan 1&nbsp;&nbsp;CNA",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Rides booked on CDG’s Zig app to cost up to 40 cents more from January 2027",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZ05DNFdSREp3eVdBMm8zVlRKcTF0TWt6Z2NMRktubUNGbTlkQlZwZWtNcVljTzhwOEFMS0NoRXZyMlhxQXJ5clRxdjlZUWlPb2FTeERZWWRSaXNsWDBLbFBleGNZb0ZpV2k2SWlxN0pJUWc?oc=5",
+      "published_at": "2026-12-24T11:42:00",
+      "snippet": "Rides booked on CDG’s Zig app to cost up to 40 cents more from January 2027&nbsp;&nbsp;Yahoo News Singapore",
+      "source": "Yahoo News Singapore",
+      "category": "Singapore P2P",
+      "ai_summary": "Rides booked on CDG’s Zig app to cost up to 40 cents more from January 2027&nbsp;&nbsp;Yahoo News Singapore",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
       "title": "Grab wants to buy everything and be everything",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSy1JWjVIOTBRdllVZEwzVndQN2lZVXQxcUgwU3Zzb1NXZWttX0YyWW9nR29WT3ZleFBJWFg1QWJiYW11WXpHNFBQS0dNZkxGc2NkU2VDWE9HTENaSFVZWm43MFZSYi1YWEpQdThYLTI3X3RqY1NfME1yRklPOFk2aFp2MWhacUhuV3ZGR1JDTQ?oc=5",
       "published_at": "2026-12-24T04:15:00",
@@ -39,14 +65,27 @@
       ]
     },
     {
-      "title": "Grab Shares Trade Near 52-Week Low Following Singapore Fee Increase",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UbzZ4cVRnT0VFWDBIWElId2RQTEFScjk2UlNhY3dweG9LcV9EY2oxeUhGTnF0SHk0YWxReW03OWJwa1lwRGNlSUNLT0h4YWVIZjFGYWxxbUZ0aUMtRjU5STFR?oc=5",
-      "published_at": "2026-12-23T15:22:00",
-      "snippet": "Grab Shares Trade Near 52-Week Low Following Singapore Fee Increase&nbsp;&nbsp;재경일보",
-      "source": "재경일보",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab Shares Trade Near 52-Week Low Following Singapore Fee Increase&nbsp;&nbsp;재경일보",
+      "title": "Uber, Lyft, Airbnb or Turo: Understanding insurance in the shared economy",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRkpoZnBXRWdlWVpTdDhxVk5XNGxBYlJVWlR6dldJQ05fbDRGQVpORG9sVkRFbG1TM3RJWnpZOENOenMtZ3hyX1k2TEROdzZxMDZlaHpBSmZhX3pScHBjR1dSRjhrdzVvRDhnMGtfVkFOb1RzS2lNZjlhTHdzbDVmQ3BPa1BSckdvMTlwNmtQUjFKdU1KZlhwU0J5dUh1RUJfNUx4NkhjMHg2a0NDbEw0Z2lDUG80ODE2VEJ2VTNXeFZBcVhiYXlDTm5wcU5vYUNRM2ZBcmp0LUx3N3oz?oc=5",
+      "published_at": "2026-12-24T00:30:20",
+      "snippet": "Uber, Lyft, Airbnb or Turo: Understanding insurance in the shared economy&nbsp;&nbsp;kcentv.com",
+      "source": "kcentv.com",
+      "category": "Global P2P",
+      "ai_summary": "Uber, Lyft, Airbnb or Turo: Understanding insurance in the shared economy&nbsp;&nbsp;kcentv.com",
       "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Grab to Raise Platform Fees in Singapore From Jan. 1",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2NVa2x6YklMdEdmWFNlaTM5ZWhZUUM2dEkwZEJzMmhQcWE2TVZRY0tqNzI2VWc5ZGpXWnpDcTRSZGxJeW9jcGtDTk1GMWdrdE1SQTV1YU1YN2stOU90MG1mTlBFX1pyUFQyMmRBeWVMZnpQc2l0VzlpUXdkVGN3Y0NRaksyVUk0NjkwVnJVaEpHdDFkbmNNcDB1QQ?oc=5",
+      "published_at": "2026-12-23T15:12:09",
+      "snippet": "Grab to Raise Platform Fees in Singapore From Jan. 1&nbsp;&nbsp;Moomoo",
+      "source": "Moomoo",
+      "category": "Singapore P2P",
+      "ai_summary": "Grab to Raise Platform Fees in Singapore From Jan. 1&nbsp;&nbsp;Moomoo",
+      "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
       ]
@@ -65,13 +104,13 @@
       ]
     },
     {
-      "title": "Grab to Raise Platform Fees in Singapore From Jan. 1",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWJ2OEptOEpZQnV6dHpFZXpCNE1SbXlILWVUQi1WQU1sVkdzWkpnUzVPYkc5UDJpTENLSWN1MUdYMVdmRjhIM1BtNUtoT1VJTkVDVFFyNnhvX0N1VGNiUlhYUTlwelJzMWJXU1V0cEZTNktSMmxMdVg5cFBvcU41RFgwNmtxbEFTUGlOc3lCbFdGdUtHN0dCblBpdHNJMUJxUVg1djRacw?oc=5",
-      "published_at": "2026-12-23T09:54:34",
-      "snippet": "Grab to Raise Platform Fees in Singapore From Jan. 1&nbsp;&nbsp;marketscreener.com",
-      "source": "marketscreener.com",
+      "title": "Grab raises ride & delivery charges",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODQ0dmN4ai1pX2NvOFR2dVV6YWNfZk81Um4zLWtPaWpnaXBlWElhZkhJVlFHaENKYmpYTlYxbWpoTWl0dWRNQ3FNd3AyYWp4MnZWTy1WRXlDSERJRXlDbjZjNDhwUjZKQk9sNkFSOFJYN2tmejllQVdhQ1JadEo3TUhMdW5Jdm1JTW5RVHFybnpXQWZ2d3Fz?oc=5",
+      "published_at": "2026-12-23T09:17:41",
+      "snippet": "Grab raises ride & delivery charges&nbsp;&nbsp;https://www.tabla.com.sg/",
+      "source": "https://www.tabla.com.sg/",
       "category": "Singapore P2P",
-      "ai_summary": "Grab to Raise Platform Fees in Singapore From Jan. 1&nbsp;&nbsp;marketscreener.com",
+      "ai_summary": "Grab raises ride & delivery charges&nbsp;&nbsp;https://www.tabla.com.sg/",
       "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
@@ -156,13 +195,13 @@
       ]
     },
     {
-      "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0pLcllsQWtCSEJWUEY4QXk0U3c5N1NTY1hrbVpuNGtYTlFxNklYNU11dkRTbDhHS1pwaEVFQnowSVhUX20xYmNMc3JEVjlGZmdDSEJmb1pTT09FM2xVLUdHV2tnVTQ3cmctdl92SmNteVpMSmVMdVgzZTRGaGZuYWFrbENBX2dQTFRUdTM0eDRsUFBEWVFDTXJGNkZ6cEFnekxqV1dxU3UzRXdKeXBBXw?oc=5",
-      "published_at": "2026-12-22T23:36:18",
-      "snippet": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions&nbsp;&nbsp;Bloomberg.com",
-      "source": "Bloomberg.com",
+      "title": "Grab to hike Singapore customer fees to fund worker pensions",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMi01eVI2NWYybkktYUhmVUNnS00xUjBhS25LckFHaHZDaDNhdlJ0MDlvTk1YUWFELXVRVDNCMlgzUkwwYTNqNmZSSk5Fd0tmeENYQXdlMWpXaGZ1V2k5bnNOR19nNGNxNjIzbmZfeGhJdTRoSWNCNFNpSWlRaWhEUEZFSW9SSjJnOGdmNkdZemVvTXdvM05PWHpPc1lxUQ?oc=5",
+      "published_at": "2026-12-23T00:58:48",
+      "snippet": "Grab to hike Singapore customer fees to fund worker pensions&nbsp;&nbsp;The Edge Singapore",
+      "source": "The Edge Singapore",
       "category": "Singapore P2P",
-      "ai_summary": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions&nbsp;&nbsp;Bloomberg.com",
+      "ai_summary": "Grab to hike Singapore customer fees to fund worker pensions&nbsp;&nbsp;The Edge Singapore",
       "sentiment": "Neutral",
       "tags": [
         "Labor Elasticity"
@@ -195,6 +234,19 @@
       ]
     },
     {
+      "title": "Man to be charged after giving car-share login details to driver who got involved in traffic offences",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR3g5eWg0YXNsYkJFc2xWenBxaksyM2FFWHU1STJNN28xTGZ1SVZ3M01WdVlRanpULUx5TUdXdVdPR3RDRzJ1TUpYNUw4bHdUcEYwcERXcEZnU3RrYXR0d0t1UW45OERVandMRnlSakJUYm5nSXZiQi1xWlAtN1RuMzZOZzJXenljSGt3OWxDZmhZTFctdldISFptQVJScGljV1FXbFViOEpVVzc0VTNZV0ZVWDJzaVJ2Z1F4RThlX09BM21DbjhPcUlmZ3N4V21fYmtxWTF3?oc=5",
+      "published_at": "2026-12-22T15:57:00",
+      "snippet": "Man to be charged after giving car-share login details to driver who got involved in traffic offences&nbsp;&nbsp;The Straits Times",
+      "source": "The Straits Times",
+      "category": "Singapore P2P",
+      "ai_summary": "Man to be charged after giving car-share login details to driver who got involved in traffic offences&nbsp;&nbsp;The Straits Times",
+      "sentiment": "Neutral",
+      "tags": [
+        "Labor Elasticity"
+      ]
+    },
+    {
       "title": "From Grab rides to higher GVP fees, get ready to pay more for these in Singapore from 2027",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdzhxcXk0UktnWV9kbjQ4Vmdlb210NWc4dmJmVUdnNmdWa0dhc2tRNjFCYldCeVVEM1BWNkMwVWF6dnpqc08wM0Zub19fRnVHdTJUS3NFM0N6X0lnSVlhRlFjdm5qN2hIUnpyeG93b3RzV3BVZjdqcWh6cmJEN0dwQ3lJU0d0ckxBQnhQa0MwUWR0TmVOcWJZdEJRT2RYbHVDbDMtYmRLN2dETTRmVEU3N0g5TWlheTE0dko4VElJdjhKSERIN2VBTU1pZnQ0T1pvZTczdHZvampSbzhZbmxWbW5NRDJ5ckZLRmxtcEJkOFN2ZGFvbEVjb2F6VGVMMTdrcG5n0gGIAkFVX3lxTE9vT3VXSTdvalhHeUc0WXd3dEx2MF91Z3RwcjBmN3lsbEUzQVM5aTRlMldnRDBOYzAzVTlfRDlzN3ZXTExZUGVvVGVMM3dySGlsamR4VVc3cjJxOTZmMHVKdXltbWhsZkRTN3lxTzBzOVF2bmFNWE5ieWhRc3NKYkptVV9sU3FzWmp2cW14VEJnU3Fid29BUEEtSXhZMUNfMlA4VnhRN3FFdW5rRlhMbEp2RFpwU2Jfd0lZWGVGMXRkWHFyWkZUR0xNQlQxZ2g2YkZyM2g4Q0FTRmtaRWxZQUJnM3NyNXNuVzZ6SGlZRlJGWFdQT2JlTW1EcGRlNmt2WjNfN3psak1CRg?oc=5",
       "published_at": "2026-12-22T13:02:20",
@@ -216,19 +268,6 @@
       "category": "Singapore P2P",
       "ai_summary": "What's Happening This Week? Top Finance News in Singapore (Issue #102)&nbsp;&nbsp;MoneySmart",
       "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Grab to raise Singapore ride, delivery fees from January 2027",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUIwa3pXbHBMQXktSXdmYjRjcER1R0RYSVVmT2I4ZXE2R2JBekVfN2xHc21JaENvbHNLLUFHdklnQUltdnhNNER5ZklGdXYtUVJOdHpkUHpMZ1NYUXMzdHpCNUUxQ0dHcE1qNkVxMUhrVFh2bVNYOWpsOGM5TmtYRDJXZ2FJcTk3NFZwd3RHS1RFM0dHLVBQZGdEQWhyZi1ZSEl5Y0w0Zw?oc=5",
-      "published_at": "2026-12-22T10:24:00",
-      "snippet": "Grab to raise Singapore ride, delivery fees from January 2027&nbsp;&nbsp;Tech in Asia",
-      "source": "Tech in Asia",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab to raise Singapore ride, delivery fees from January 2027&nbsp;&nbsp;Tech in Asia",
-      "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
       ]
@@ -312,17 +351,16 @@
       ]
     },
     {
-      "title": "Consumer Reports: Important insurance info for gig workers in the sharing economy",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZTFLNzhZeFk2VFFnOU9aSkdubXB1TnhSMVZOTURkOWZHdmNVM2QxZ3gyVVlBY1JDdUx0eVltdWNydUNRVTZVS3pGUVJFLUcyM1Ntc0RBc2JjWFRhOWtPWVFfajFvMWQzbmNqZzJCcHJhajRwMEVXZHFGYzBEV1BvS3JUODNlQnpiUE5ubVJjekZNQUhLYy1IWHp1RkttZWsyRmFJ0gGoAUFVX3lxTE84a1VydW5hV0FhWXJlbFBYcE9EdDkzVEItLW8wMlZycVQyWlZLdVdTaVZ3UjFqTmFLYjJsRjJ1VHpHZDlJOXVLTWEyYm93Z2hRbkpNaHBkY015UFdfdjdKYzVSM1NrcFVqdEJBcURPdmo4dDYxTU8zMC1hNW9yME1jNHZkaDNrMnREeHZkTTU4cldnQmdvdXUyR3k2U29QLTVrYnd6dmFNVw?oc=5",
-      "published_at": "2026-12-21T23:41:20",
-      "snippet": "Consumer Reports: Important insurance info for gig workers in the sharing economy&nbsp;&nbsp;6abc Philadelphia",
-      "source": "6abc Philadelphia",
+      "title": "Rs 300 for 2 km, Rs 1,500 for 10 km: Woman shares Goa's expensive taxi fares, says lack of Ola and Uber is",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPUmIxb0VveWtqaDRwTThPc2xOc0EzZzctVFBxNEhqa3cwcUpfdjhOTUt6cFdBTE45bjFpRHJYUG1YM05pOGNYQ1hqVndNbUg1OUF0V05PZG1OZlBrWjFBRzQtYnZOZlhvOWwxWmFTbjBCY2twTkROM2NZbWtMblJld2lRTjdxZmRnX3VUZ0pJRkhFRm54ZXVZSERnQ0lIbDVrNmtRNDdjaEZXNTk5ajlqaXZiVk1TVUtZRDhGUFpTRVZFYnFKVENYOWw2MHdUelBiQmIwX0lSZ3BEeU9pdXBVTkU2ODJnWThEMjMxMDR1Z0NNSGZqRlM3LTdCSzlsRzlKUk81YlJSTnRLQk8zaGM3TXIyX0g1UHNIMGhtTmYwWGctUUhEalZGeWVxNHp0WloyWWo3cW5pZFdKMTDSAcACQVVfeXFMTlA3cE5kZ012UnJERmRwMUhLZjVWVFBpbmwxMFFNOHhhQWtFWHdUNDFUTU5HZmdEV252VjVrT2VlQkRPeWNnN0ZaUjBoUTA4dnItLVoxM2VVM3gyeWZLZS1ob0FCUXFyVEFJblNGcTFpbUFmRTdXS2p4YWhpcmF6V3EzdkRFMmkwOFVmRzhnZHlHaGdkMlR6RDdneEZGUzBPVm1GeURDa2Z3dUpZd3hlSHlxaWk4M2JpU0diTy0zZHE5SVI2bndNWFJfTmpCbEx2NnZ0ZnZoRHRMSWp4cGk5TnNyWE5Nb0FYR3hhbjBNa0pEZGR4V0Q1M3Bsd3lVWGkzTVZSYy1yRFo0T1Z3V3N6aEZ4RGJEbmw1V2Q3NzVTNkxqX2xaMjQzUndQbWxrTnh6YTVJUzRNSUZ3NGU0eGlvLUo?oc=5",
+      "published_at": "2026-12-22T05:18:02",
+      "snippet": "Rs 300 for 2 km, Rs 1,500 for 10 km: Woman shares Goa's expensive taxi fares, says lack of Ola and Uber is&nbsp;&nbsp;The Economic Times",
+      "source": "The Economic Times",
       "category": "Global P2P",
-      "ai_summary": "Consumer Reports: Important insurance info for gig workers in the sharing economy&nbsp;&nbsp;6abc Philadelphia",
+      "ai_summary": "Rs 300 for 2 km, Rs 1,500 for 10 km: Woman shares Goa's expensive taxi fares, says lack of Ola and Uber is&nbsp;&nbsp;The Economic Times",
       "sentiment": "Neutral",
       "tags": [
-        "Strategy",
-        "Labor Elasticity"
+        "Shared Mobility"
       ]
     },
     {
@@ -404,19 +442,6 @@
       ]
     },
     {
-      "title": "'Enough is enough': Grab delivery riders upset over Balestier mala restaurant's alleged long wait times, lack of hygiene",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX3p0V1pzSFJ2aXpjVzJTZGRMVUp4ZE1fT0xyM256Z2F2T3hqQ3JibEVaaFpEdm5ESWhGWjF3MmxVdWpjUUdOX1hkRFJkN1Z2bkNPVDlWNG1fLVRPcEVlYUFCSDdyaEdyV0oycU9rVGEyZkRtdzZuVmJsbnlHcFJ5YndPVlBSOFRaUDRNaHZrSGx2OU1mUHlmREJveFNidnBM?oc=5",
-      "published_at": "2026-12-17T22:00:00",
-      "snippet": "'Enough is enough': Grab delivery riders upset over Balestier mala restaurant's alleged long wait times, lack of hygiene&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "'Enough is enough': Grab delivery riders upset over Balestier mala restaurant's alleged long wait times, lack of hygiene&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "How much does Washington DC charge Uber and Lyft riders in fees?",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUjVSNXhOZGN4NWcxZlM3YnNOX2lkRWVtd0xEVmkxa2xqd0ZpS3YxT3NUcmtmcXFYeWdwMkc1WkRYNHdQOG1SNTdBT2JnVUZUZ3F6NndhVGc0Q2tzejA5UDhUd19TZkZRazJudndDcTN4c0Q3SW9kNHNQRHl5NUNqdTBNaXdCMlVZUENYUFVEUEVpR1NDdDV6cVN2XzUwWFEwZFlpdmtUVU1GUUJhOUUycjlsc3hqb0trdzRQZk1CQVM3aFNjemwxbG1pX01YM25KcXdNWEp3?oc=5",
       "published_at": "2026-12-17T18:09:36",
@@ -456,22 +481,9 @@
       ]
     },
     {
-      "title": "Can Employees Commute Tax-Free On Uber Or Lyft?",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWppcEJUbVNTVjR1UE9RR3JFaC1HSFItUV9GNUNmT21PS1JibFJYYTUxaUo2N2NLVDJ6OEEzeVlwUmk2c04xVmRPUTJYa1hyUUFoUFRwU0wtRTBWVUxPaDV0Yl9EVjJ5c0I5ZGJOaWlzMFppOThWQUV5MjVYbTFpRnNYSGdNUkpUMmcwc2dvVXB6ZlZyQmRoUk1KQzZsSU8xTGJ5S1pKX08ydXNGRjRmbXNpa3pzTm8?oc=5",
-      "published_at": "2026-12-16T23:57:27",
-      "snippet": "Can Employees Commute Tax-Free On Uber Or Lyft?&nbsp;&nbsp;Legal 500",
-      "source": "Legal 500",
-      "category": "Global P2P",
-      "ai_summary": "Can Employees Commute Tax-Free On Uber Or Lyft?&nbsp;&nbsp;Legal 500",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZdFozbTByNXFrQU93VDNMN1VtT01YVkZuZEVtalhaeFR6NXhJMTRjYVRzdkY5U01HTzVkaF9ydmVINmJnV3JSZU1pM3lJMkJSQTNnLThsS2RXd0x2cHVfUHhvemFrYTVEU21ZcGV5amV3eVRE0gF6QVVfeXFMTzVDa1cwZXNxRFpJM1NpODlmOU5peWMzdEozVEJRRjFaZFNXbmc5YkZ2V3N2bHdkYW1xUFBsajdJbXdlSnp1a29mRnJCNXg3SGh2QW9PcGlxQms1NWlRQmdUTEV3Ul9Ka2g0Q1hlQm0xeHFJZDMwbXh4a3c?oc=5",
-      "published_at": "2026-12-16T21:35:57",
+      "published_at": "2026-12-16T08:00:00",
       "snippet": "Uber snaps record losing streak as robotaxi pressure drags on the stock&nbsp;&nbsp;CNBC",
       "source": "CNBC",
       "category": "Global P2P",
@@ -482,22 +494,9 @@
       ]
     },
     {
-      "title": "Exhibition | Tada Hengsapkul, 'Beneath the Calm' at Ames Yavuz, Singapore",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzhrYjUtMHlVZGxSMnJZbC1CdlFCY0QyeHJBazFCbVk0cERHQzdxTzExcUNCN2lDRWdPTERLOS1ZYjNad3hzUjJFTng5VThTR3NiRWVaRWRxcHZvQjB3UF9ibWtwNnduY3VCOGtsXzhIS2syUnVhdTNscUx2UUFmWF9MTVJoU3o2ZmY3d2tPdW9RRV9jd3c?oc=5",
-      "published_at": "2026-12-16T18:30:51",
-      "snippet": "Exhibition | Tada Hengsapkul, 'Beneath the Calm' at Ames Yavuz, Singapore&nbsp;&nbsp;Ocula",
-      "source": "Ocula",
-      "category": "Singapore P2P",
-      "ai_summary": "Exhibition | Tada Hengsapkul, 'Beneath the Calm' at Ames Yavuz, Singapore&nbsp;&nbsp;Ocula",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "Does Aveanna Healthcare (NASDAQ:AVAH), Lyft (NASDAQ:LYFT) or Expedia Group (NASDAQ:EXPE) Show the Most Durable Returns Among Services and Travel Quality Names?",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQTdWaUdNTFdBM3dnV2VsYU1RMDBHYl9MbURXckh0QkNQWmNlMGQtOWt4TWJnYXdXdVA4UzYteERTQ0N5RGZPdFpzX0dKaktlT2QzUXpDbDFsbWdDdlVaakFCUmtVenBPRElPSlRVXzBvMEZqQ3NBRk9LS3lvVExBX0tGYnZSTWltSHpjQ0J6Q1VBbUlCNUh1Q1ZRaHJlSmE4US1neFpxYmdlMXQ1NjYtX2pKeDQ5Smd3VmF0RWN2T0w3Y0ZKWW53Z09YMmN1d3VwaURzYXVUVHhwMTZoTTFwYlRFLWxreEN1UDA0cmFRc28ycGp5SW41eDY0UXh2SnIyaXZydlpoQVRPN1JMaG9CRWo1Zw?oc=5",
-      "published_at": "2026-12-15T13:57:00",
+      "published_at": "2026-12-16T08:00:00",
       "snippet": "Does Aveanna Healthcare (NASDAQ:AVAH), Lyft (NASDAQ:LYFT) or Expedia Group (NASDAQ:EXPE) Show the Most Durable Returns Among Services and Travel Quality Names?&nbsp;&nbsp;Kalkine",
       "source": "Kalkine",
       "category": "Global P2P",
@@ -574,12 +573,12 @@
     },
     {
       "title": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3lrX205UDJGZ1JFa3ZVMFNRcXVJNmo0OHViWVNOSlE2ODVGU0RzU1JkMFNRYW84RV9FaTU4QjhhRHVPYWZIQmpWYVVhLU56LTB6dDBsc3FTVFVRalEzaUdaRll2RDZhTUlvckZvUlhtTXhnWnRVUzZ4ZXVkQm5wbHF0aTlNWExta09ZRExnenpoQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mYm51UmZYU0d6MF9FTVBpd1RHMDdaRDhIbEFIUTR6eG1YMnhwaWpubUVpWEtnOGhCNmo1NlF3Q1haTDdTMlNoemFCQUoyaDRqVXhVdWluMTE5clhIRlFNTGVndHJZQ3E5S2NjV2ZobmRjSEx3T0hzZ0kwaEM?oc=5",
       "published_at": "2026-12-10T08:00:00",
-      "snippet": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft&nbsp;&nbsp;Woman's World",
-      "source": "Woman's World",
+      "snippet": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft&nbsp;&nbsp;AOL.com",
+      "source": "AOL.com",
       "category": "Global P2P",
-      "ai_summary": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft&nbsp;&nbsp;Woman's World",
+      "ai_summary": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft&nbsp;&nbsp;AOL.com",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -747,10 +746,10 @@
       "title": "Lyft launches $10 flat-fee shuttle service to Logan Airport",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNFdklveTJSbktlMUFMem1Da09SR1BhOElhaEhRSUNuNUs0cjFtT2lNZExiUlNVSjF2SEFNd3JpcjQyYTBRLXRXdnotMFFLUUpiZUx6VjFEcE05YWRQd0tIbGpMakYyaUJkSGlJQnVLb2VKUWY2YkRaTzctMk1KWG9sajB1Y00xcHZBZ2ZqbXpTd1RMZEp2QWRWUXpVcjlQRHBhcWZR?oc=5",
       "published_at": "2026-12-07T08:00:00",
-      "snippet": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive.com",
-      "source": "MassLive.com",
+      "snippet": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive",
+      "source": "MassLive",
       "category": "Global P2P",
-      "ai_summary": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive.com",
+      "ai_summary": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive",
       "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
@@ -818,13 +817,13 @@
       }
     },
     {
-      "title": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc1lfNXE4eXVqelpHWW1QWUpRZDVXRHpQSzgtcUFfRTctVEZnRUN2VnIwb0FnZmFETzRJeEhCUnBFOEdTajRUcVh3NDVDNWhkTlZVYlRwN1d3cEZRdXc3cDFTVW9XV2pCMmVFa05DblNybEZXdEw3QklQVVNLZWRoa3pvTVYydw?oc=5",
+      "title": "New York City is preparing to put Lyft’s Citi Bike contract out to bid",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGN1MTJCYzQ5NlNZRDc3aWVVaE0tQ3JNUEo1WG55c1ZXN2p5c05iRFgtUmxzZ2p0a3o3Q0V6UDRfaUZoYTlNeFZUWC10S1otZnBzNWdia3d5dFZuMjBJT3RfUWl4S3I3d2U3WjY4U3VCa2g3UUNRSWZYTnBsM0RuamNWLUw2M2tfQUpJ?oc=5",
       "published_at": "2026-12-03T08:00:00",
-      "snippet": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;Yahoo News Singapore",
-      "source": "Yahoo News Singapore",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;Yahoo News Singapore",
+      "snippet": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
+      "source": "Crain's New York Business",
+      "category": "Global P2P",
+      "ai_summary": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -996,20 +995,6 @@
       ]
     },
     {
-      "title": "Santa Ana Uber and Lyft Accident Lawyer | 2026 Rules",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNkJkb1hwRjQyZ05ncDNEdWF0YWRIWE55ZUJpNkdjeUVlUlJGYnFrSnB5MmV5NGl6c1dqUFEzaWEyVXE0aGNqQy1PUWdYalBiVVBMQ2stajFnSjdkSUxzcXdLellHQ2NzNDJIV2NwSEdnSG9zakkzQnNNVGtUYkFpVXhkbHlocElRNXc?oc=5",
-      "published_at": "2026-11-28T08:00:00",
-      "snippet": "Santa Ana Uber and Lyft Accident Lawyer | 2026 Rules&nbsp;&nbsp;Beverly Law",
-      "source": "Beverly Law",
-      "category": "Global P2P",
-      "ai_summary": "Santa Ana Uber and Lyft Accident Lawyer | 2026 Rules&nbsp;&nbsp;Beverly Law",
-      "sentiment": "Negative",
-      "tags": [
-        "Regulation",
-        "Electrification"
-      ]
-    },
-    {
       "title": "ComfortDelGro’s Zig signs Singapore’s first collective agreements for platform workers",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeThpUVBScUxhS0JwS1RGQV9nVUR6OERMSGFNTTY4UkZwbTZITmcxWnVmOTZWUGljZjE1SkVEeUVrNFphNTNJTEFoVXZaRG5JSlJXRGVoSlZoWUl4QnJKajZWQ0JfeDBJZlJ4UDhUTnVpYkdzWlJXVllLLWJoNUhneGVQWGxZNzZfUVprdFNkZDBxOGxZOW9vWGNkREFRaVY1TGtvMnFtVk1HanRweDNudWNGSFlpUlc1dmN3aG9n?oc=5",
       "published_at": "2026-11-27T08:00:00",
@@ -1084,6 +1069,19 @@
       "category": "Global P2P",
       "ai_summary": "CT Launches $15 Uber, Lyft Credits: How To Get Yours&nbsp;&nbsp;Patch",
       "sentiment": "Positive",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Uber Or DiDi: Which Stock Keeps More Cash?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3liMkJyNVh0MXBkb2x5c1RqcDRMRWlScDBGRm5Xa09JMGxNaktuNF9kV3JkQ3BHUHpDNURhWFZlYWJLVnJ0NE91cnpDX3B5UlgyMmVVRFBqU2tDb253R3c5eFFLdjBtaDFKOHhPQlpfTU5kNm1NanpjdENmLWxqVkgzdFBKVjA4REFVSm5XYzFkSXluWUxIbmt6YmZPckVsMXB5Sg?oc=5",
+      "published_at": "2026-11-23T08:00:00",
+      "snippet": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "source": "Trefis",
+      "category": "Global P2P",
+      "ai_summary": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
       ]
