@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T04:26:00.477645+00:00",
+  "last_updated": "2026-12-29T05:41:52.572588+00:00",
   "ai_active": false,
   "executive_brief": {
     "headline": "Systems Dynamics of Global Shared Fleet Operations & Curb Economies",
@@ -25,6 +25,19 @@
     ]
   },
   "articles": [
+    {
+      "title": "Goa taxi crisis: Why are Ola and Uber still not allowed in India’s tourism hotspot?",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTNJQmNVb2EzNjZqcFduX29XRGxkbEpkNEZrSDVnNktLanpHakNUWTM3OTlMaU0tcDV2a0Rsb1RiWENsQXlTa0VOaEE4SE5SVkU3dmJFazlXMnJZVW5VX3NKOTJSRlo2dm5MZnZRQnh1WTFOOVBpQjZCMWRZWnJXTi13MWJxOFJmcEZiYmdUa1BJdS1MajY3Qnd2UDJBa0luMkMwX2xTSDhzZXZoNFdDanNmVFFycm5kU3pRanY2ZXVHS3ZZbldmRXIwcWhvaGNDWjlicXRtbHI3UQ?oc=5",
+      "published_at": "2026-12-28T15:06:00",
+      "snippet": "Goa taxi crisis: Why are Ola and Uber still not allowed in India’s tourism hotspot?&nbsp;&nbsp;THE WEEK",
+      "source": "THE WEEK",
+      "category": "Global P2P",
+      "ai_summary": "Goa taxi crisis: Why are Ola and Uber still not allowed in India’s tourism hotspot?&nbsp;&nbsp;THE WEEK",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
     {
       "title": "Singapore ride-hailing fares face another hike as Zig follows Grab with higher platform fees from January",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc25jMWRNN0p4Y2ZjUzRjVlotLVYtX25HQ3RZQkZnLWdYa3RLWG9fekpDNW16ZG9MOGpXTnVxVGNjeGphbzNoa0s2bmRLR1hBdDV2SS1MaUl5ODAxOUhGS1oyMmk0UWZkSUZITjVzTTBvWlJieURvalh2aXI3LUhrSWpOd1J1UkxzQlNpUXBoaFhmeG03aUptVnN6STVCSE1BODRHalBvZGdON2RTeURFVUlhR0hIN0lvYy1UMUl2b21CZFhEakN5SVFfSVRqcTZrb0FPOGFoSV9ZWlRXVExvNlpCdVdTaF9vNmxSbnQ3NnpGN29kT2s00gH8AUFVX3lxTE9LXzZtSnhRc0NHazRWRFJ4ZHJiT19WUU92R0UwaFdmWWEwak5sMW1UYXNoUDVtUGZ4WXVIa1FSRUI2bTI1VGh5bGkzUUd3Vk00UTcxbVhtNHBqQkNITUJyeDdzUUlxQkNlQXczdnN2dEdPWFpDSDl5Wkk1WW5VYnRKaDdacHlEeVNEOU5hMTNtRVFkaFdCcldINW9KNDJlQlluUk54YTc4dEJ5a1V1bHl0bEUxSDJYaFBIeGk0Q20tZS1ObHUxSDZLakd0UFRSdUZicGJlSldBa2pDbms0em5pc080eHFrUHJ0eGE4Wnh5YVFVWm5sNXZQTnc1bw?oc=5",
@@ -59,19 +72,6 @@
       "source": "Irish Mirror",
       "category": "Global P2P",
       "ai_summary": "'Cash-grab' or a 'thrill'? Critics split over new Harry Potter streaming show&nbsp;&nbsp;Irish Mirror",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Is Lyft (LYFT) a Great Value Stock Right Now?",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTNkUG1hSW01SjVOT0F5ZHFrN1FRUDJ3R0MtYUVRVGdNMDVRVmVPeDN1RW11QU9CS2tpejkwVUZjckRtVDlURE1TaVMwSnFJNTVoNjlOU2tjVng0ckJ3T21sMGlmNVFpQlVfa2h3TUcxN190S0ZqZWRlcWdxT3BRWHZDN0pNR0ktQnRoblJnbzIzWVdmWWNj?oc=5",
-      "published_at": "2026-12-24T13:40:05",
-      "snippet": "Is Lyft (LYFT) a Great Value Stock Right Now?&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "category": "Global P2P",
-      "ai_summary": "Is Lyft (LYFT) a Great Value Stock Right Now?&nbsp;&nbsp;Yahoo Finance",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -114,19 +114,6 @@
       "sentiment": "Neutral",
       "tags": [
         "Electrification"
-      ]
-    },
-    {
-      "title": "Coachella Area Law Firm Offers Free Cab, Lyft Rides for Christmas Week",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1JnVFVpUVhaYXNNMXFVLVRmaGphNU9zWlJWRlAyLXgzaUJKSXpQZGdfSDE0R214LURsOS1NQTZUcmUwamtBZDVEdW1GdWozeWhhTTVaRVhXbWN2c3diSzhMcjFNLWFYeTQ2OFRVUmNZUE1iRUs5QzU2RHM2V3hHYVJzQWh0SzlNOW9KOGpBcmctamRlNE1DbkdEbG1oNWJMd21NV0kwZ1RPNk1Jb1h6Zk9iNXZDMWlkOWZaMUdR?oc=5",
-      "published_at": "2026-12-23T14:27:00",
-      "snippet": "Coachella Area Law Firm Offers Free Cab, Lyft Rides for Christmas Week&nbsp;&nbsp;MyNewsLA.com",
-      "source": "MyNewsLA.com",
-      "category": "Global P2P",
-      "ai_summary": "Coachella Area Law Firm Offers Free Cab, Lyft Rides for Christmas Week&nbsp;&nbsp;MyNewsLA.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Regulation"
       ]
     },
     {
@@ -195,19 +182,6 @@
       ]
     },
     {
-      "title": "Grab raises platform fees in Singapore following increase in mandatory contributions",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVA4UDF2R2s0YXVnUHZXbmw1bFRjS0V1b2tzQWk4bF9GZFZsRi1lU1o5RlFqSEtONEhHOURQdjYxUXJwN0oyNHdKRzhiM2tJNXBHS1lOQUtnaG1QQXI4SjNkNUFBaGY3Z3BXaGVNWmppczA4bTRUdnNhbC0ybUlOM2pZd2VybURxanRrWmNJQjBSa1B1VXNLMnRXM2FncmgzWTNQUEdwNXQtdw?oc=5",
-      "published_at": "2026-12-23T01:27:43",
-      "snippet": "Grab raises platform fees in Singapore following increase in mandatory contributions&nbsp;&nbsp;Traders Union",
-      "source": "Traders Union",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab raises platform fees in Singapore following increase in mandatory contributions&nbsp;&nbsp;Traders Union",
-      "sentiment": "Positive",
-      "tags": [
-        "Labor Elasticity"
-      ]
-    },
-    {
       "title": "SEA airport travelers face $200 Uber rides amid snowstorm",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WeEpkdXI4NGw5WjJvVV9mVlUwZWRsNEpiR2VPUEgybUJFNG9hUEhPcjhkcHpHUFh2Z1NDRkk5LXUzbDJTdmcyMG5DMXhpYjVpVnpLODljQThUdUQwZ0pfS2I2MXpVMGhUSXNIREs0ZXR1LXE2VHhN?oc=5",
       "published_at": "2026-12-23T01:00:38",
@@ -260,29 +234,16 @@
       ]
     },
     {
-      "title": "From Grab rides to higher GVP fees, get ready to pay more for these in Singapore from 2027",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdzhxcXk0UktnWV9kbjQ4Vmdlb210NWc4dmJmVUdnNmdWa0dhc2tRNjFCYldCeVVEM1BWNkMwVWF6dnpqc08wM0Zub19fRnVHdTJUS3NFM0N6X0lnSVlhRlFjdm5qN2hIUnpyeG93b3RzV3BVZjdqcWh6cmJEN0dwQ3lJU0d0ckxBQnhQa0MwUWR0TmVOcWJZdEJRT2RYbHVDbDMtYmRLN2dETTRmVEU3N0g5TWlheTE0dko4VElJdjhKSERIN2VBTU1pZnQ0T1pvZTczdHZvampSbzhZbmxWbW5NRDJ5ckZLRmxtcEJkOFN2ZGFvbEVjb2F6VGVMMTdrcG5n0gGIAkFVX3lxTE9vT3VXSTdvalhHeUc0WXd3dEx2MF91Z3RwcjBmN3lsbEUzQVM5aTRlMldnRDBOYzAzVTlfRDlzN3ZXTExZUGVvVGVMM3dySGlsamR4VVc3cjJxOTZmMHVKdXltbWhsZkRTN3lxTzBzOVF2bmFNWE5ieWhRc3NKYkptVV9sU3FzWmp2cW14VEJnU3Fid29BUEEtSXhZMUNfMlA4VnhRN3FFdW5rRlhMbEp2RFpwU2Jfd0lZWGVGMXRkWHFyWkZUR0xNQlQxZ2g2YkZyM2g4Q0FTRmtaRWxZQUJnM3NyNXNuVzZ6SGlZRlJGWFdQT2JlTW1EcGRlNmt2WjNfN3psak1CRg?oc=5",
-      "published_at": "2026-12-22T13:02:20",
-      "snippet": "From Grab rides to higher GVP fees, get ready to pay more for these in Singapore from 2027&nbsp;&nbsp;The Economic Times",
-      "source": "The Economic Times",
+      "title": "Man to be charged after giving car-share login details to driver who got involved in traffic offences",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR3g5eWg0YXNsYkJFc2xWenBxaksyM2FFWHU1STJNN28xTGZ1SVZ3M01WdVlRanpULUx5TUdXdVdPR3RDRzJ1TUpYNUw4bHdUcEYwcERXcEZnU3RrYXR0d0t1UW45OERVandMRnlSakJUYm5nSXZiQi1xWlAtN1RuMzZOZzJXenljSGt3OWxDZmhZTFctdldISFptQVJScGljV1FXbFViOEpVVzc0VTNZV0ZVWDJzaVJ2Z1F4RThlX09BM21DbjhPcUlmZ3N4V21fYmtxWTF3?oc=5",
+      "published_at": "2026-12-22T15:57:00",
+      "snippet": "Man to be charged after giving car-share login details to driver who got involved in traffic offences&nbsp;&nbsp;The Straits Times",
+      "source": "The Straits Times",
       "category": "Singapore P2P",
-      "ai_summary": "From Grab rides to higher GVP fees, get ready to pay more for these in Singapore from 2027&nbsp;&nbsp;The Economic Times",
+      "ai_summary": "Man to be charged after giving car-share login details to driver who got involved in traffic offences&nbsp;&nbsp;The Straits Times",
       "sentiment": "Neutral",
       "tags": [
         "Labor Elasticity"
-      ]
-    },
-    {
-      "title": "What's Happening This Week? Top Finance News in Singapore (Issue #102)",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TSkMzZU01RlhfU2t5U2V6Zkl1bXdEM2UzdG11YTNyNUhiTXNUaFE1SVJYWkZ2dFZJQXhIU3pqTUFubjdHblBOSTY2S0Z3dGJuWDQ3TkxGTmRzcVRwbmNXNHNtOVVfVXdud1FIemducWRkY0lMZHc?oc=5",
-      "published_at": "2026-12-22T11:25:13",
-      "snippet": "What's Happening This Week? Top Finance News in Singapore (Issue #102)&nbsp;&nbsp;MoneySmart",
-      "source": "MoneySmart",
-      "category": "Singapore P2P",
-      "ai_summary": "What's Happening This Week? Top Finance News in Singapore (Issue #102)&nbsp;&nbsp;MoneySmart",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
       ]
     },
     {
@@ -294,19 +255,6 @@
       "category": "Singapore P2P",
       "ai_summary": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027&nbsp;&nbsp;BigGo Finance",
       "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Grab to raise platform fees by 20 cents per ride and 10 cents per delivery from January",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOXNteExUaEZVRm1qXzY5bFZHUFlSOWx2a3hwMU85akl5V0UwY3doMmZiNzJUa2Utb2t4UzY0S21MU1V6bWxTLWZaYkpINXJUM3NZTjVBdEVQNkxZbUdJalJQMG96QTdPS1lXV2k0aUdBQmFBTWk0S0RnSlBoZGRzZ3JqcUg2SHdvOEYxMks2Vk1RQm51Njd3UEdKclZ4UmJJVHpxN1BqVngtdWZKbnpCa3dn?oc=5",
-      "published_at": "2026-12-22T09:46:07",
-      "snippet": "Grab to raise platform fees by 20 cents per ride and 10 cents per delivery from January&nbsp;&nbsp;联合早报",
-      "source": "联合早报",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab to raise platform fees by 20 cents per ride and 10 cents per delivery from January&nbsp;&nbsp;联合早报",
-      "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
       ]
@@ -390,19 +338,6 @@
       ]
     },
     {
-      "title": "Review: Citi Rewards Card",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HR3FqQWhtWVlJMWxmY0JyQmxUbEhPSzNHUk8tVkMxMHh4dmRyRVR5T1NWdUhGdC1QT3NMUV82UVBNeHdSOFZCWnV0VkVGeXowV3Q1QXQzVWYxVll6QWVONU1pMVBEOVh5cGwyVkN2Q1p6Zw?oc=5",
-      "published_at": "2026-12-21T03:00:46",
-      "snippet": "Review: Citi Rewards Card&nbsp;&nbsp;The MileLion",
-      "source": "The MileLion",
-      "category": "Singapore P2P",
-      "ai_summary": "Review: Citi Rewards Card&nbsp;&nbsp;The MileLion",
-      "sentiment": "Neutral",
-      "tags": [
-        "Electrification"
-      ]
-    },
-    {
       "title": "South metro’s MVTA partners with Lyft and Uber to offer on-demand rides",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1p6clFOd213anB2Z25IbmViVnJreDFJYUNJNjdicTRuaHJ0VXdaeklyel9fUzkyeWpxWmhudHpob0FhYVpJUDhveFlYNDlIdWdDT0swbm9MM0JfckdlTVZreVlDVkZxT2d5RVFlWS1PZ0loQUQ5bF9Mb2tyNF92b1FQVVFvMXIyRGtta0VvXzJxb0FoTkEzbVd4WQ?oc=5",
       "published_at": "2026-12-20T22:00:00",
@@ -449,19 +384,6 @@
       "source": "The Points Guy",
       "category": "Global P2P",
       "ai_summary": "Should I take Uber or a Taxi from MIA to South Beach?&nbsp;&nbsp;The Points Guy",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Where To Find The Best Pizza In Singapore",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RN0JleHNaNGhRNlJJZTA0NmZjeVB1UUlYZnAzeHFINjVPN2N6cE1GQjl5RFRnM3lrcGZoQjZPWlJIN1RJOVRIS3UtNjEwOHNfQmM3dS1VbzFvMzQ3dDA3ZG9OWFotYjJXcUgxRVFNTDNIc3lTOHYxSEs2eXdhQW8?oc=5",
-      "published_at": "2026-12-17T08:00:00",
-      "snippet": "Where To Find The Best Pizza In Singapore&nbsp;&nbsp;Urban List",
-      "source": "Urban List",
-      "category": "Singapore P2P",
-      "ai_summary": "Where To Find The Best Pizza In Singapore&nbsp;&nbsp;Urban List",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -559,19 +481,6 @@
       ]
     },
     {
-      "title": "Grab gives BTS fans a lift with concert perks",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2hvb0JUbU0xYjV2S3hMU3VBX0VXZTdva0l1dzdYdWFNUnVlQU1GY1g5YkZndzlhT0RFVHNCQTRGd3dHanBOcEoybl9lSGtCdFhPcjBhN0xpWDhrbElzc0tiTkthUUJtblNmVEIwMktLakVfZ1BvMllvdllpOXFEZTZDc0V4THdOQWZF?oc=5",
-      "published_at": "2026-12-10T08:00:00",
-      "snippet": "Grab gives BTS fans a lift with concert perks&nbsp;&nbsp;Marketing-Interactive",
-      "source": "Marketing-Interactive",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab gives BTS fans a lift with concert perks&nbsp;&nbsp;Marketing-Interactive",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "7 Rideshare Safety Tips You Need To Know Before Getting in Uber or Lyft",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb3lrX205UDJGZ1JFa3ZVMFNRcXVJNmo0OHViWVNOSlE2ODVGU0RzU1JkMFNRYW84RV9FaTU4QjhhRHVPYWZIQmpWYVVhLU56LTB6dDBsc3FTVFVRalEzaUdaRll2RDZhTUlvckZvUlhtTXhnWnRVUzZ4ZXVkQm5wbHF0aTlNWExta09ZRExnenpoQQ?oc=5",
       "published_at": "2026-12-10T08:00:00",
@@ -585,13 +494,13 @@
       ]
     },
     {
-      "title": "BTS 'ARIRANG' In Singapore: Free Shuttles, Ride Deals And More From Grab For Concert Nights",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzNBWFdWQ015TDUwTG02ZjJQdjY1azNDbG1JR0FPSDQyMm1yWm1ZeWctb3QyRG9xTlo5T01zMklCekx2Q3hzNEdYNktJYnNNM0ZWV0JKeldRMFdHNmJhd3BGNDRPWGxYTklhcFVRcHhwZ0puX2dqbE1wOEl1ejh2UVdtTjRUM2YydHY1Z3p0NUJVMDdNQ09sVE05Qk43R1U0S2IzaWJ3Wi15M3ZQVmc?oc=5",
-      "published_at": "2026-12-09T08:33:35",
-      "snippet": "BTS 'ARIRANG' In Singapore: Free Shuttles, Ride Deals And More From Grab For Concert Nights&nbsp;&nbsp;NYLON SINGAPORE",
-      "source": "NYLON SINGAPORE",
+      "title": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNkx3RzVvTXVnSXJFOEhlc284OUNTbWZiSFYxY2owcEdJck55Um5teElMdkNYemdDYmZQTWczdGxUSGVoOVpTNE5aTzZta2U2M0poT3JTOWtnektoajRLbGsxc1dxZDYta0IwTzdIQ1NzanY2d29qV0VteWc4WU1zWlUzRGlpa3Q4YUptd1ZMSjlNajkzRzVIMGFMS245NHp4TzhpVmJfTGxCOGxGTlE1cmEzOWEtajd3bjVvVQ?oc=5",
+      "published_at": "2026-12-09T08:00:00",
+      "snippet": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights&nbsp;&nbsp;CNA",
+      "source": "CNA",
       "category": "Singapore P2P",
-      "ai_summary": "BTS 'ARIRANG' In Singapore: Free Shuttles, Ride Deals And More From Grab For Concert Nights&nbsp;&nbsp;NYLON SINGAPORE",
+      "ai_summary": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights&nbsp;&nbsp;CNA",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -609,32 +518,6 @@
       "tags": [
         "Electrification",
         "Labor Elasticity"
-      ]
-    },
-    {
-      "title": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNkx3RzVvTXVnSXJFOEhlc284OUNTbWZiSFYxY2owcEdJck55Um5teElMdkNYemdDYmZQTWczdGxUSGVoOVpTNE5aTzZta2U2M0poT3JTOWtnektoajRLbGsxc1dxZDYta0IwTzdIQ1NzanY2d29qV0VteWc4WU1zWlUzRGlpa3Q4YUptd1ZMSjlNajkzRzVIMGFMS245NHp4TzhpVmJfTGxCOGxGTlE1cmEzOWEtajd3bjVvVQ?oc=5",
-      "published_at": "2026-12-09T08:00:00",
-      "snippet": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights&nbsp;&nbsp;CNA",
-      "source": "CNA",
-      "category": "Singapore P2P",
-      "ai_summary": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights&nbsp;&nbsp;CNA",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "BTS Arirang Singapore: Grab rolls out free shuttles and ride promos",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckc0VUhJT1d6dmFKUlhnQ3RkYXNjeFRrM2FTVTZSbnVEeVFSaFFZeFlSZ01KVkZGZ09lbGtEUFlIalJWR3E5MXBoNlc4Sjk4N1Y3ZllyT0VUS3o4VkFiVjlGenlSVEtFOEw4MENLekxheE1SallNNHNQX3JaZGZZMm9B?oc=5",
-      "published_at": "2026-12-09T08:00:00",
-      "snippet": "BTS Arirang Singapore: Grab rolls out free shuttles and ride promos&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "BTS Arirang Singapore: Grab rolls out free shuttles and ride promos&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
       ]
     },
     {
@@ -677,19 +560,6 @@
       ]
     },
     {
-      "title": "ComfortDelGro appoints SBS CEO as group chief public transport officer",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUEw5T3JtaTEzQ1g3NHN4UjNvaHVjb21jZHBGRWFiT0VNdDdQMnc1dE5aUWFBMFQ3ODRaUjNRNWtHSVAtZG1UT05xd1hmR1dYSXVOZV95cndLMHp1eHJzSVBtV1hFNzltUkFZQlBNV0RmVnRMY084MHRzWXo3SE51RFdidm1JbWxIbTZHZUNQRC1iWlp0dEoyNlR6RHNZUW5Zdy1Xc0RjRGtMWlFyQmIzTE55Z1ctaVZVWWRDZzAzdw?oc=5",
-      "published_at": "2026-12-08T08:00:00",
-      "snippet": "ComfortDelGro appoints SBS CEO as group chief public transport officer&nbsp;&nbsp;The Edge Singapore",
-      "source": "The Edge Singapore",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro appoints SBS CEO as group chief public transport officer&nbsp;&nbsp;The Edge Singapore",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "SBS Transit CEO Jeffrey Sim to double as ComfortDelGro’s Group Chief Public Transport Officer from next year",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaV93N2lTVUpNR1VhYThxTmtuMUtlQXI1TWVYbkpmVnB1U0JWQTFqeE9NZXFnU3I1R1hEXzdHWmk1XzVtNnVCWXI4UHpNeDk0dzU5b19NcjA3cDhTWE5sTG45dGdVVWZRSzB6QUp5TTNjcDAyRDBSUjQ5U0tRZTlpb3BmT1dqOURZb3d3Z0VtY0c3c2VvTjBhSnlHX0FnSFNWeGJRYy1VMUxZcWVjeHpoWU1TV1RMdHp5a1B3d2pLc1o1d2dHdHNjeHZFWXMwenBxZ2dqdjZoWQ?oc=5",
       "published_at": "2026-12-08T08:00:00",
@@ -703,13 +573,13 @@
       ]
     },
     {
-      "title": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVTRpMWQ4VFBlTVR2TjdReHZrYjRwdEJyQzdjMzhXOGxrMDIzRjBPdmFzekU0UUxEREprM21VYm5GMkpjbkJMcmRCUkpjeXlELXNaS0pORzNTVVZxQzNKSmo0bE0td2w2SjBF?oc=5",
+      "title": "ComfortDelGro appoints SBS CEO as group chief public transport officer",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUEw5T3JtaTEzQ1g3NHN4UjNvaHVjb21jZHBGRWFiT0VNdDdQMnc1dE5aUWFBMFQ3ODRaUjNRNWtHSVAtZG1UT05xd1hmR1dYSXVOZV95cndLMHp1eHJzSVBtV1hFNzltUkFZQlBNV0RmVnRMY084MHRzWXo3SE51RFdidm1JbWxIbTZHZUNQRC1iWlp0dEoyNlR6RHNZUW5Zdy1Xc0RjRGtMWlFyQmIzTE55Z1ctaVZVWWRDZzAzdw?oc=5",
       "published_at": "2026-12-08T08:00:00",
-      "snippet": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
+      "snippet": "ComfortDelGro appoints SBS CEO as group chief public transport officer&nbsp;&nbsp;The Edge Singapore",
+      "source": "The Edge Singapore",
       "category": "Singapore P2P",
-      "ai_summary": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role&nbsp;&nbsp;AsiaOne.com",
+      "ai_summary": "ComfortDelGro appoints SBS CEO as group chief public transport officer&nbsp;&nbsp;The Edge Singapore",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -758,10 +628,10 @@
       "title": "Lyft launches $10 flat-fee shuttle service to Logan Airport",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGNFdklveTJSbktlMUFMem1Da09SR1BhOElhaEhRSUNuNUs0cjFtT2lNZExiUlNVSjF2SEFNd3JpcjQyYTBRLXRXdnotMFFLUUpiZUx6VjFEcE05YWRQd0tIbGpMakYyaUJkSGlJQnVLb2VKUWY2YkRaTzctMk1KWG9sajB1Y00xcHZBZ2ZqbXpTd1RMZEp2QWRWUXpVcjlQRHBhcWZR?oc=5",
       "published_at": "2026-12-07T08:00:00",
-      "snippet": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive",
-      "source": "MassLive",
+      "snippet": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive.com",
+      "source": "MassLive.com",
       "category": "Global P2P",
-      "ai_summary": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive",
+      "ai_summary": "Lyft launches $10 flat-fee shuttle service to Logan Airport&nbsp;&nbsp;MassLive.com",
       "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
@@ -778,20 +648,6 @@
       "sentiment": "Positive",
       "tags": [
         "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Singapore autonomous vehicles complete 35,600 rides accident-free in 9M 2026: LTA",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemhwZkczdEZWS2FXellfU2xWRzI5c3dsYzcyZ29tVV9SR25fMWFHQ2JKNmZtd0ZFa2VRY3NmSXFTOFlUZjZLTVJ1N2RuWkNyVmptOVRkZGdOOXo2SlhOamNGZkhrbHZaNUpBY1A0dEdFY3JEZk1YQzd3Y3A2aDljckNDRUt6ZWxyd2Q0THdKNnI1V2ZjVXppSmdwQktRMk4wWU9neFlGU3J3aFpHbzFqblV6U1d2NXVHOVNN?oc=5",
-      "published_at": "2026-12-04T08:00:00",
-      "snippet": "Singapore autonomous vehicles complete 35,600 rides accident-free in 9M 2026: LTA&nbsp;&nbsp;The Business Times",
-      "source": "The Business Times",
-      "category": "Singapore P2P",
-      "ai_summary": "Singapore autonomous vehicles complete 35,600 rides accident-free in 9M 2026: LTA&nbsp;&nbsp;The Business Times",
-      "sentiment": "Negative",
-      "tags": [
-        "Regulation",
-        "AV Fleet"
       ]
     },
     {
@@ -822,6 +678,19 @@
       "source": "Yahoo News Singapore",
       "category": "Singapore P2P",
       "ai_summary": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;Yahoo News Singapore",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "New York City is preparing to put Lyft’s Citi Bike contract out to bid",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGN1MTJCYzQ5NlNZRDc3aWVVaE0tQ3JNUEo1WG55c1ZXN2p5c05iRFgtUmxzZ2p0a3o3Q0V6UDRfaUZoYTlNeFZUWC10S1otZnBzNWdia3d5dFZuMjBJT3RfUWl4S3I3d2U3WjY4U3VCa2g3UUNRSWZYTnBsM0RuamNWLUw2M2tfQUpJ?oc=5",
+      "published_at": "2026-12-03T08:00:00",
+      "snippet": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
+      "source": "Crain's New York Business",
+      "category": "Global P2P",
+      "ai_summary": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -887,19 +756,6 @@
       ]
     },
     {
-      "title": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3B0VmtoV0tkdjJDZWVtVXdMTjBxak12bVRyM0V6aUhHcWE0Z3hTMklVeVVhWkF3RFluZzQ3bnlkdGM2MkRxajhhN3F1S0NnS3ViOGU1ZDVJRDRQU1NKMXQ0MkZhbklWS0xneFcxU2JKZFZCSEpqa0RjdWNLZVhXV2ZadWhWX28zS3M4bDZFOWV0N0Q1?oc=5",
-      "published_at": "2026-12-02T08:00:00",
-      "snippet": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Labor Elasticity"
-      ]
-    },
-    {
       "title": "Grab fare withdrawal delays resolved after drivers’ association steps in",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWlhaYWtsUGMyQzVLNTh1eWgzQUpJZFhJMmY0TnVrY00wMjE1X24tV25CLUt3STJ5ZVpuT2hNMk9aNWVkSGlINVZuOGxNUlNKUi1iWVFjVlVzZmFmX09PZjZQRnFLTWM3UEpKbXFsWU1oRHdab0NGODM5SzBkT2NJZGVhUklQR2pBLWFMYVBncDFtd20ySEppMTI5aVRqQVJQcG5DUzV4Q1FiOVJzLVlvLWgtaWhkS213OG9zeDNn?oc=5",
       "published_at": "2026-12-01T08:00:00",
@@ -937,33 +793,6 @@
       "sentiment": "Neutral",
       "tags": [
         "Electrification"
-      ]
-    },
-    {
-      "title": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0FKV2pRNnBSUGp2aFZTcHROc0xOcU9NSTdaVDB2ZmJpWW90emR4b3JsSUZNZkh3cnNZSGxlR1BnekJ6R0x1Y1hsakRkeWU2NzFhc1ZlbzYwSjluSVlHUmFvaFJzRlFVbmlnVjNSRFhMa1ZkOXROQjJiNExGaDU5RnJpXzEtcmVha2ZHVy02cm9QOFlKQWJyRlJ3bmwyc0JhUTFoX1hXZkVDcUdJMk1lb2EtSmRUdTBqcnJ4Rmt2RFFSS2lTeEJUdWtPVUZEZw?oc=5",
-      "published_at": "2026-11-30T08:00:00",
-      "snippet": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace&nbsp;&nbsp;The Business Times",
-      "source": "The Business Times",
-      "category": "Singapore P2P",
-      "ai_summary": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace&nbsp;&nbsp;The Business Times",
-      "sentiment": "Neutral",
-      "tags": [
-        "Regulation",
-        "Electrification"
-      ]
-    },
-    {
-      "title": "Grab, SUTD & IMDA launch practical AI training for SMEs",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRk9QUE5RQjJEaUV1TXpRN3E1UUdvREx1cTREcDY2cVFrS21jRTZHcDNCQjRJSWsyVnp6eHloZDNBZ0xERi1tNlNYc3lXUHdUTFNRNkhncGhfZFpqeldQOVUwLUNMcHB6UFltb1A0dkx2TWIxRG5rRmxGZ0JWd29IQ3NIMTlVS2Fmdy1jSFgybE1yaE1tWXIySXFFdjFqYkVweG5WckNLV0pSaFJIY1lmRXByN1RRcFEzdzVObzIzd2lPYUN6NktiRm9aOVZ3a0hYUmcwSUt1U09abXVMbHpSOEtXYmhIclNPM3poOQ?oc=5",
-      "published_at": "2026-11-30T08:00:00",
-      "snippet": "Grab, SUTD & IMDA launch practical AI training for SMEs&nbsp;&nbsp;Grab",
-      "source": "Grab",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab, SUTD & IMDA launch practical AI training for SMEs&nbsp;&nbsp;Grab",
-      "sentiment": "Positive",
-      "tags": [
-        "Shared Mobility"
       ]
     },
     {
@@ -1046,32 +875,6 @@
       ]
     },
     {
-      "title": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdlpHM1pORHpmUmdXTHRLOEFhaDUtbzVTZzRXZHE5dmViRkNkT1BPVlZXemVzN1NDSTFieTFuZ3RXS1hVMmRubXBndUdFVFlvNUJxY0dZMmdacXU1ZGZDNmxCbTVZXzlUU2FET1owNmVGcUhfQmVCYmN3?oc=5",
-      "published_at": "2026-11-24T08:00:00",
-      "snippet": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection | Lianhe Zaobao",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1AtOFdFT3dONXEzVmdtUmV0Qk5NeFBvMjdjencwVlQ2WGVDcko3M1c1NWlfV0N2SHdRRUUzckJKRW03cTJkWUtkX0ZEdDRZR3Z0WFJXNEhqajJweDVTYmN5Y3YtOU9YLXVUY3EwNmhzOTlvaGwxQVFFZGxyc3VTZ29pN2FlMWh5b3hxc21UakVZRlVFRTdiQUFHOXZISnY2OFRnaHAxX2hYZ1pDMmlsMG5QcHpSSFBBVWdWSThDOThCdS1qTS0zbEM4eUFnaWJ3bmlnRw?oc=5",
-      "published_at": "2026-11-24T08:00:00",
-      "snippet": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection | Lianhe Zaobao&nbsp;&nbsp;联合早报",
-      "source": "联合早报",
-      "category": "Singapore P2P",
-      "ai_summary": "CASE receives 168 car-sharing complaints in first 10 months; three operators accredited to strengthen consumer protection | Lianhe Zaobao&nbsp;&nbsp;联合早报",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "How to get a $15 voucher for an Uber or Lyft ride in CT this holiday season",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmlkNjlDMU5faTFqaW1KaC1SOTRuSFRRZzZyQVNYQ3lhTFA5dDB2dXJ3Q3laVEN5WDBFMi13eURkWnBRcHItNG4zUlZseGFPTzBGRXoyREU1dWFjQkxzbjViX24tYXJQRktZV3N5TGJkem42bDFCRGtuLWFMeWRmSUVwNl9adFJyZThtV0ZKWWdnWWxqRUVVZUVaUQ?oc=5",
       "published_at": "2026-11-24T08:00:00",
@@ -1082,6 +885,202 @@
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
+      ]
+    },
+    {
+      "title": "CT Launches $15 Uber, Lyft Credits: How To Get Yours",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWZDOUNKMW5OQ2FsbU5QZkhxT1VUWTY4T0lSbzViLWJYZ3VzWVlQcXI4S01QdkdCcWJaeFAxQThYcmxhb0xVNHhibVNBSjJvcjUya1JBMXZ0cDI0bnRBQzM1bFRmSnFyREVvdFh3UWIxdW9abHRwNWpvekNtdUQwTmN3cU85NURUeWM2djNyUQ?oc=5",
+      "published_at": "2026-11-23T08:00:00",
+      "snippet": "CT Launches $15 Uber, Lyft Credits: How To Get Yours&nbsp;&nbsp;Patch",
+      "source": "Patch",
+      "category": "Global P2P",
+      "ai_summary": "CT Launches $15 Uber, Lyft Credits: How To Get Yours&nbsp;&nbsp;Patch",
+      "sentiment": "Positive",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Uber Or DiDi: Which Stock Keeps More Cash?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3liMkJyNVh0MXBkb2x5c1RqcDRMRWlScDBGRm5Xa09JMGxNaktuNF9kV3JkQ3BHUHpDNURhWFZlYWJLVnJ0NE91cnpDX3B5UlgyMmVVRFBqU2tDb253R3c5eFFLdjBtaDFKOHhPQlpfTU5kNm1NanpjdENmLWxqVkgzdFBKVjA4REFVSm5XYzFkSXluWUxIbmt6YmZPckVsMXB5Sg?oc=5",
+      "published_at": "2026-11-23T08:00:00",
+      "snippet": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "source": "Trefis",
+      "category": "Global P2P",
+      "ai_summary": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRSm9yM0Examlad1BrOXlkZll2NWM0OG11bXdPMndUMlNTYlpuaVJwWkJ1bGhrYjM2YlRlcTZVRHpKX3diUW1IZXpzdTNpREZnQ0VRWGg2WFN6M0JBaVFWNUJiVUdMbmFtZ2lr?oc=5",
+      "published_at": "2026-11-22T08:00:00",
+      "snippet": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip&nbsp;&nbsp;Money Crashers",
+      "source": "Money Crashers",
+      "category": "Global P2P",
+      "ai_summary": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip&nbsp;&nbsp;Money Crashers",
+      "sentiment": "Negative",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDJPaHRXYjhiaWsyRUJuY2s3c1ZXcGQzdzNpRkJxdzB4cWxjSFoyaGNhNC1DYTVlWkRWTWdLMXVZUFkxZDJRazhDeGJYM3pCQ2ZFLUw0eTFyYlA4OTVPQWkxZHBlR0pCLUk1RGRNNWJkR19IaUl0Z0RGVEw1anU3S19aemhVWFdLcklTRngzY01ubTdyRnluYmRVdnBEeDBHVzNPNDc4XzN0RXI5SlBQSTQ3cTd2ZjM3QUszZ01RMnFsNjdveE9uWksya25YYU3SAdcBQVVfeXFMUElQakJCSnpZOFdhd0FaOVV2ZGpGcGR1UHgyaUpUUkdEYURfOThURm9jUEFlWks2RHBIVmU3MUw4MUZIQjd3Y0o5M2wwTVFoNlg5ZnZIVVNPc0p6UVd4UGNOUmRQbGpnQnppQnd0SHB0WTlPZXdZQ3VMeGFaVy1ncmhOZlpEOGp0cmp4TUlPN1VVcjJVMFN6ejJWRnZiNGd3RU1qeTEzS1hTNW56eFFzVGtQOGd5NVBIV28yVURXbVc2ZjZOdXBYNWJ0T0hnM1pITU1WV1ZNSTQ?oc=5",
+      "published_at": "2026-11-20T08:00:00",
+      "snippet": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays&nbsp;&nbsp;NBC Connecticut",
+      "source": "NBC Connecticut",
+      "category": "Global P2P",
+      "ai_summary": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays&nbsp;&nbsp;NBC Connecticut",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
+      "title": "Advancing US economic mobility in the age of AI",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEhpWVZzZkVVa1VpWENQME5GMVVmaUI5a2xMYWZsZy1NX3NuY3g4V3ZzTllQM3VpMVJGQk83MW81SVo2NHZRcUltd1VMQ2pPNzBSZWlpcUNWbGd0YmNEMWNZeGU3dTd5N3JodUxtaGI5a2tEUmJqRmVYeGdWVEpDUHdQSGFZSE52di0xRXRyTFdzMjAyN1VJbkNmVG1nU0VIY1VHUm5mdFlkdEc1b2tEZlBJR1o2TzVG?oc=5",
+      "published_at": "2026-11-20T08:00:00",
+      "snippet": "Advancing US economic mobility in the age of AI&nbsp;&nbsp;McKinsey & Company",
+      "source": "McKinsey & Company",
+      "category": "Consulting Opinions",
+      "ai_summary": "Advancing US economic mobility in the age of AI&nbsp;&nbsp;McKinsey & Company",
+      "sentiment": "Neutral",
+      "tags": [
+        "Strategy"
+      ]
+    },
+    {
+      "title": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3A5bXdVUWJjd000bDRvQVVBbmJvNmtMMk9Rejc1ZlRpWmktWENKRlZRbmhTXzJTS0x6TGNFZkZpTU5kcWxFaDVvV1p5azVhZHpKRGp0NjVtTTlmY0tMcGpaMWk2d1VLWFBSc0swSEFkU0tqenhtektHSkJwUjVWajlJczRpWlFNLTd4emhDX0JNclUyRjZXbjV4SVhHNzFpdHdVOW5BZ0NrZw?oc=5",
+      "published_at": "2026-11-19T08:00:00",
+      "snippet": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?&nbsp;&nbsp;Zacks Investment Research",
+      "source": "Zacks Investment Research",
+      "category": "Global P2P",
+      "ai_summary": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?&nbsp;&nbsp;Zacks Investment Research",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Uber is testing rides for 10-year-olds and paying drivers extra to take them",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkoteHBtMktadk9vejEtUVltSHJDaEdlZG5Gd09pR1duTExvNXBGMWMycjRVbHFUaWZTV19EVi1tMnpOeVM5enlXenFRUlhoVmczVXpZX0d6Ukktd0hlOGFMUEEyeEdOWFdNckN6cjRLQXNLMDlUdXFBei1jbUJwQ2ExS29nVXExazduZ0VwZExTMHJ4RDdN?oc=5",
+      "published_at": "2026-11-19T08:00:00",
+      "snippet": "Uber is testing rides for 10-year-olds and paying drivers extra to take them&nbsp;&nbsp;Business Insider",
+      "source": "Business Insider",
+      "category": "Global P2P",
+      "ai_summary": "Uber is testing rides for 10-year-olds and paying drivers extra to take them&nbsp;&nbsp;Business Insider",
+      "sentiment": "Neutral",
+      "tags": [
+        "Labor Elasticity"
+      ]
+    },
+    {
+      "title": "CPI | Tesla, Hertz and Uber Face Antitrust Suit Over $4.2B Electric-Vehicle Deal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGJ0SkV3MFZXbnlOSV9wUzVfWjhqcXNnem1hMVJFMU9oM3RPR0VIREFLMTVQdDNjbzFwNGhWZ3pFNTJmeWgxN1J1UDR6Zk9WU1Mta3NHLUpFNGZ4ZjZCbjB2VlUyYVAzMy13S2xsR0N1c2FUX1JyelM2c2F2dkp0U29rSUpVSmNQN0pEOXJJOVRCd3B2U3FQRFJIZThlZnVYYjVnUURXeUN1dw?oc=5",
+      "published_at": "2026-11-18T08:00:00",
+      "snippet": "CPI | Tesla, Hertz and Uber Face Antitrust Suit Over $4.2B Electric-Vehicle Deal&nbsp;&nbsp;PYMNTS.com",
+      "source": "PYMNTS.com",
+      "category": "Global P2P",
+      "ai_summary": "CPI | Tesla, Hertz and Uber Face Antitrust Suit Over $4.2B Electric-Vehicle Deal&nbsp;&nbsp;PYMNTS.com",
+      "sentiment": "Neutral",
+      "tags": [
+        "AV Fleet",
+        "Electrification"
+      ]
+    },
+    {
+      "title": "ComfortDelGro to offer app bookings for rides between Singapore and JB from Nov 23",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnpaS3RhV3ZLdExXelpvbFVQT3dKSFlJdGt2Yjc4aUE1WTl3OGlWS1pFM1pDbkxJYXdLb1ozVGtyUHFhQmNFcDh4ZFp3ZGlSQ2VJY1NaNGhMWU84eWpQcU1CS3BkMnNRcUhOVFpUaEM2RDZoaWtkdGtFUjl3V2Z4RDVVSElzd1k3b3dmemtFOGdSelpvakdTYW51SF9IZ0phRkdiWHZaODEtUkN1YXc?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "ComfortDelGro to offer app bookings for rides between Singapore and JB from Nov 23&nbsp;&nbsp;CNA",
+      "source": "CNA",
+      "category": "Singapore P2P",
+      "ai_summary": "ComfortDelGro to offer app bookings for rides between Singapore and JB from Nov 23&nbsp;&nbsp;CNA",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Travellers can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQellrWU80Wm1TMmRDVjRiYzdISy0yVnBmNWEwNy0yUkxOWDlqRzBUSXJVYnh4WHZ3M2RSeWlfVGk5d3ZMQmNoUVdZcmdxTXFjWHJmYm9JblpXY0ctRHFGTmZhV2drWGJOdFlPYlBWc1lkQkhQZVBESHlHTzdqanRtSFp6QWpDSjVsemxrN3pmeGdGUjBnbm93OVQ3S3JLb095dnNJY2hYcXB4WXRqTjNJRE1YY19GWGM0YW1SQll4UGQ4YWtqdl84UUd0ZW12SWpBSklGbEdRZzZjQQ?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "Travellers can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;The Straits Times",
+      "source": "The Straits Times",
+      "category": "Singapore P2P",
+      "ai_summary": "Travellers can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;The Straits Times",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "ComfortDelGro and Malaysia’s Kumpool team up on cross-border taxis; Zig starts on 23 November, Kummute next month",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVBGdm0zZE9KcE41dV9RdGZCaWV4bWFmclFsX2FpUXpZMnZ2V0pfSDlYX1lmMWh2dVBqdTRWZjV4ZTItR3ZucUM4RFpXOEktc19IYlMxUFpvWEVNa2xmeDVPdEhieDBwYW5oMnpvajkwMDJFUTlnT21PYXZiM1NFeXdkbnlrclBZRjkyb3ctdlVjYTBxdU9Jd1N4SDBkaTlTVVZOR3ZFdkVWYWE3dzRZRktKRzAzQTAwMkxhZTFGcmFMdS1tbG5PZmNUQXh3ZHJ0STdndEpR?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "ComfortDelGro and Malaysia’s Kumpool team up on cross-border taxis; Zig starts on 23 November, Kummute next month&nbsp;&nbsp;联合早报",
+      "source": "联合早报",
+      "category": "Singapore P2P",
+      "ai_summary": "ComfortDelGro and Malaysia’s Kumpool team up on cross-border taxis; Zig starts on 23 November, Kummute next month&nbsp;&nbsp;联合早报",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Travellers can book private-hire rides to JB round the clock from Nov 23 on ComfortDelGro app",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbVZOa05XN1YxN2dQSk1Zb25icU8zSzhZcnpWVWRHSzFTdGR1M1ZoQ2xNS1FrZzBIQTM2bVhQT2tETnJ5bWhKOXZvQkZJeDdyTG94WEN6cWNyUGJDblNqb0dja0ltdGFTVl9SaVNoM2xrSFYxMF9BT01nSjh4cXBsa1REOUxTOFJEX2wzSUdENmFZYUtjaWJOMW40MVYzbmU1WGRldF9ReTliS2ZFRlpVLQ?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "Travellers can book private-hire rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;British Chamber Of Commerce Singapore",
+      "source": "British Chamber Of Commerce Singapore",
+      "category": "Singapore P2P",
+      "ai_summary": "Travellers can book private-hire rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;British Chamber Of Commerce Singapore",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Travellers from Singapore can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQXzktZl92Y0Z6VE4wSGRUalZpLWN0ME1qbDV4ZzVTT1Jrc0lUdDdncVZZdmNwdGZtMVJoWUxJU3JYckhUUWVvR0N4VmtPNUl2TWxCd05aRWhwSGx2RUROMkZZUFZMbGE5Zk00cVMyaFpqbHMxOG4xeEJPd2pfMldUcmtEME10YkZrNWJscTNEV1JWQi0zb1FGRzZja240SFRPOU4xN1hzYkxHVnVvR090czNsMzUzZmhUdjZuckl5MHBzaHFnWGM5U0phRmhtMDhEOUxHc19Ob2VWX2dINFN1dkFIbi1rT3NwRklqZjNTWGdlVmlxQmc?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "Travellers from Singapore can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;The Star",
+      "source": "The Star",
+      "category": "Singapore P2P",
+      "ai_summary": "Travellers from Singapore can book taxi rides to JB round the clock from Nov 23 on ComfortDelGro app&nbsp;&nbsp;The Star",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Nebraska regulators seek rideshare safety data after Uber, Lyft testimony",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNzVfeW9BemdjWkRPb0dfQnpQdXI0UjA0cGhKLTJoaENyVU4tRTFtbmR4aEZXWndXdzNraDNqaXRtc1FIOExNZmJvZXJmT0hnS1dJZ0c3NExHbmJfemhucW5kTWVmUDhyU01MS09GcXpWWWJoeTNGQ3hpbVEwelo2OTZYa0xQc2ppQVh3d0lBR05fTlZrbFIzSUZGc3MxYWs5VU1wRFkzOGNEdlZE0gHAAUFVX3lxTFBMT3dYdVhRZzJrTTdEbEF6WmhfZmwtbHpnNGVNazBnMEQzbUZnVDZaWU56bDJLTklJbHB4cmVPc3lzV3JPcy0tUWlSbjhrYWNpbVJILUZzTjFqUEdzRHFlZXh1dkFtVWlOVElEVmtnM2ExZ2x4dFNmU0ttQVA3clNzV1RhR1ktUkJRVlNxXzNEd1NHeW9WQ0hIREx2RHg0NUgxQTVoTDZoUk1JV0xGTFQ4OFR3VE5TY1RVME40RnNDQw?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "Nebraska regulators seek rideshare safety data after Uber, Lyft testimony&nbsp;&nbsp;KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "category": "Global P2P",
+      "ai_summary": "Nebraska regulators seek rideshare safety data after Uber, Lyft testimony&nbsp;&nbsp;KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Grab vs. Uber Technologies: Which Gig Economy Stock Is a Better Buy for 2027?",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUjk2bDVJVzI3SC1CS3FmUnBJSW04Tm5uam1wWFBaa09hVDY5S2JWaEs4bHZsZlltUXM3OXRiVTg1VEw1OEl2R0F5Q1FUakZQaVBBX1JnNHNhV0hqTVdicVQ5MkVhNzJWdDd4dXdyaEpHdUtDNVdpbmR0TDF6aS1tYlA5elJkU3ZWOGRpdkQ2eEpEVDlKMnlzZnRn?oc=5",
+      "published_at": "2026-11-17T08:00:00",
+      "snippet": "Grab vs. Uber Technologies: Which Gig Economy Stock Is a Better Buy for 2027?&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
+      "category": "Global P2P",
+      "ai_summary": "Grab vs. Uber Technologies: Which Gig Economy Stock Is a Better Buy for 2027?&nbsp;&nbsp;Yahoo Finance",
+      "sentiment": "Neutral",
+      "tags": [
+        "Labor Elasticity"
       ]
     }
   ]
