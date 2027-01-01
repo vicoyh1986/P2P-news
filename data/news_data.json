@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T04:47:29.241811+00:00",
+  "last_updated": "2027-01-01T05:02:47.899497+00:00",
   "ai_active": false,
   "executive_brief": {
     "headline": "Systems Dynamics of Global Shared Fleet Operations & Curb Economies",
@@ -25,6 +25,58 @@
     ]
   },
   "articles": [
+    {
+      "title": "Self-driving vehicles to start becoming more widespread on S’pore’s roads",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclRaV0FMa055UG1YWGZ6dkN3SnlKSjlmZDk4MEJmeENCWmQ2eEd2b25YZDRBc3pQLVh1cTh0UEp5VWRhbWZDV1hGS3NNOTFvbHAzb01HZWpzQUpBd0lORTFJa3p2MlZOQ2s1SGJtQUJ4RkJ1aGM4ZXZJc0djb2ZBTlpaNWpGLVVtYll3OXlUc2hNYnN4bHlGekhveEFsWC1sTFZXVXI0Q2lTalJfVTJzcllwYkNrSllVeEtsSQ?oc=5",
+      "published_at": "2026-12-31T21:00:00",
+      "snippet": "Self-driving vehicles to start becoming more widespread on S’pore’s roads&nbsp;&nbsp;The Straits Times",
+      "source": "The Straits Times",
+      "category": "Singapore P2P",
+      "ai_summary": "Self-driving vehicles to start becoming more widespread on S’pore’s roads&nbsp;&nbsp;The Straits Times",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "How to get $15 off Uber and Lyft rides in Connecticut on New Year's Eve",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM0VqQ0o4RG8wbjhtRG84dGREUTZSX0o2cXM0N1lOb2dTUW9TVTEtNW1uNjBwdnNTVTRVOFZLWUhfZ2QtenNaX0ZreGd4R2E2aS16RDRuYVl5dFFsVVRMUmRSbWhVNllBR19iS2JKbnBWY1FLMFNyX1E1M21TbFBhT0thRHRad0RqSjhOdFhtcVZNWVdJZFJaV2N2Y2VvOFlLYmpBcXZEQ1hkQ3pBX01pNEZfYUhIWDJsYUw1eNIBxAFBVV95cUxQOWFyajBYY3hhVXhpYlBlLWVEUUE2anMwNzRrb3FBd3dvWUp0OGNHblRKNG85U1VBd0RQeXQ1dlY3aUJaOUo2LVpZZ0NwSHJTSzM1UGV0dzd2WTJxU0hRSlc4a0gzQnlYOWx0eEFPZGNyS09XRm1lWlRIUEFyUU5YQ3VqaW0xV3NOenpyYWJpbGZLYzdvdFZ4LXVzc3MtM2VpZ2Q0ZndiN2gwZFdYRjdnN3g4TDBXN0ZuRFJoc29McHNHeXJM?oc=5",
+      "published_at": "2026-12-31T16:20:19",
+      "snippet": "How to get $15 off Uber and Lyft rides in Connecticut on New Year's Eve&nbsp;&nbsp;NBC Connecticut",
+      "source": "NBC Connecticut",
+      "category": "Global P2P",
+      "ai_summary": "How to get $15 off Uber and Lyft rides in Connecticut on New Year's Eve&nbsp;&nbsp;NBC Connecticut",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
+      "title": "Where to get free AAA, Uber, Lyft rides in Florida on New Year's Eve",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDRFZW4xVVlzSEd0NTg1cXhOX05QMDdnUHZscnFrRDQ4SHpNbldTWWk4b2c4VTN2RkFxOU8tMGZMZUlsQTZPTFhJa0dKb1AxWk56VGI5a1VLdXMwbF9NOTI3NWVMSEEtWXg3MU80LTJWbURMeEk3UWZSaVJfa1VEZnBHS0F3Y2xSeE9lTmJpSkUzaXZ2dE0ta2JodUczUlk0aFhzSWcyS0xWQkJSeWE0?oc=5",
+      "published_at": "2026-12-31T14:24:00",
+      "snippet": "Where to get free AAA, Uber, Lyft rides in Florida on New Year's Eve&nbsp;&nbsp;Florida Today",
+      "source": "Florida Today",
+      "category": "Global P2P",
+      "ai_summary": "Where to get free AAA, Uber, Lyft rides in Florida on New Year's Eve&nbsp;&nbsp;Florida Today",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
+      "title": "Ohio offers Uber, Lyft vouchers to help prevent impaired driving this New Year's Eve",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPODlsT29DcGd0SC1GQWY5enc2N0lITy0za3ZMNkkzZHVPQndqM0pINmlWenRfVGhNVEp4UW9RczNZUUo2ZDlLT19kRm5aaGgyUVo5cUNtcDZkZ1dsbXVHYkxkSjE4WWEtREN4LTh2UHB2OWdjMU54Z3Rqb1puMXRneC1IeUZUNjN4SXcwa0kybFprQ1pSYkJpZ21FRENjZ3dXa205YXBtaXpjN2xvV2ZjcXR5SDI3OEtxdExGeG1DVFlBN1hDLUEyN2dSUzJZVzJ3azc2QzFtTkN1Z3B2UFJhRS1PX3JkZEx0VXIzYnlpcVlabHk3U3c?oc=5",
+      "published_at": "2026-12-31T10:49:00",
+      "snippet": "Ohio offers Uber, Lyft vouchers to help prevent impaired driving this New Year's Eve&nbsp;&nbsp;10tv.com",
+      "source": "10tv.com",
+      "category": "Global P2P",
+      "ai_summary": "Ohio offers Uber, Lyft vouchers to help prevent impaired driving this New Year's Eve&nbsp;&nbsp;10tv.com",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
     {
       "title": "Grab Holdings Limited (UGBD.SI) stock price, news, quote and history",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lX3NfOTcyb2NybUpldHNVOWV2MlJYa1R0elRhcWl1VGhkQ1NFQ2lrTkpISHJ1d1NqNWVjMXp0bGV2Y3dLN2JTMmdkem94WHNvNEZKTUpB?oc=5",
@@ -78,16 +130,16 @@
       ]
     },
     {
-      "title": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcy1oODh2VTFsWkRER0ZkZmhuSVlrZFlxY3o5cVJMY3JiczI4TnRyVlZJY1MybTJaaXZKbkxQZDZDZUxFRUV1N29jWEhqc2VHQWM5dnd0bHV2bUVodXhMZDVWSFh4RGZ3Q3FtNlRvTDhIR25yRDFtSmI3Z1FsT0ZLVXVxRnI3Z3ZoTFVCeUdDQnlpT3UtRjhrNnBkeXNrOU11ODNodWZsekdHQWdaRXNEOTJLZWRCZw?oc=5",
-      "published_at": "2026-12-30T15:06:37",
-      "snippet": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings&nbsp;&nbsp;Invezz",
-      "source": "Invezz",
-      "category": "Singapore P2P",
-      "ai_summary": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings&nbsp;&nbsp;Invezz",
+      "title": "New Washington law will make your Uber or Lyft ride more expensive in the new year",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRW5ZdGJObDRJM2JyN2lESHR4eUtCR2pTRTZsWkRjOEkteXRvMkdOLTVwRmlWYjVXb0pnWUFoOFVJRW9JZFlxc29ZTHluZmctaE02d3kxNUZQOFVmZDJCWTBpRl9zM1U3SWhyNmRLcEQ5ZW9vOWtIdVpUOXRoWmJPWnY1c0dncGdwMS1JSldTamw1Y3gyRjNsYTRyWHlLZVVna1ZITzJjejl1SXNZNTNSSXEtaTVHcV9HZmdUcm1PMFowcFpFVHFGWW5zSFJOc1ZSWVoybUVkU1hzVWI4eXBkYW5jZ1ZyR2Ru?oc=5",
+      "published_at": "2026-12-30T06:07:29",
+      "snippet": "New Washington law will make your Uber or Lyft ride more expensive in the new year&nbsp;&nbsp;KXLY.com",
+      "source": "KXLY.com",
+      "category": "Global P2P",
+      "ai_summary": "New Washington law will make your Uber or Lyft ride more expensive in the new year&nbsp;&nbsp;KXLY.com",
       "sentiment": "Neutral",
       "tags": [
-        "Shared Mobility"
+        "Regulation"
       ]
     },
     {
@@ -101,19 +153,6 @@
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
-      ]
-    },
-    {
-      "title": "New Washington law will make your Uber or Lyft ride more expensive in the new year",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRW5ZdGJObDRJM2JyN2lESHR4eUtCR2pTRTZsWkRjOEkteXRvMkdOLTVwRmlWYjVXb0pnWUFoOFVJRW9JZFlxc29ZTHluZmctaE02d3kxNUZQOFVmZDJCWTBpRl9zM1U3SWhyNmRLcEQ5ZW9vOWtIdVpUOXRoWmJPWnY1c0dncGdwMS1JSldTamw1Y3gyRjNsYTRyWHlLZVVna1ZITzJjejl1SXNZNTNSSXEtaTVHcV9HZmdUcm1PMFowcFpFVHFGWW5zSFJOc1ZSWVoybUVkU1hzVWI4eXBkYW5jZ1ZyR2Ru?oc=5",
-      "published_at": "2026-12-30T02:24:29",
-      "snippet": "New Washington law will make your Uber or Lyft ride more expensive in the new year&nbsp;&nbsp;KXLY.com",
-      "source": "KXLY.com",
-      "category": "Global P2P",
-      "ai_summary": "New Washington law will make your Uber or Lyft ride more expensive in the new year&nbsp;&nbsp;KXLY.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Regulation"
       ]
     },
     {
@@ -294,22 +333,9 @@
       ]
     },
     {
-      "title": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GUTVUSG1fbjE5MmgxUGgwNm1aQzltQk9RTGJvV1drenM4VHc1NlB3WUpyaFFSVGdpWW96VjNWZThydFlabGJ4TjlHcGc0b1ZHSG1LUXFkSXJ5elo0cEo4bU4wS0JvQ1hTNGg3dDNjUF9tTEQ0M2c?oc=5",
-      "published_at": "2026-12-22T09:55:00",
-      "snippet": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027&nbsp;&nbsp;BigGo Finance",
-      "source": "BigGo Finance",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027&nbsp;&nbsp;BigGo Finance",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "Grab rides, deliveries in Singapore to cost more from January 2027 as platform and partner fee goes up",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMFVfeXN6YThDMHF1dVBVVEtfQVpkNjNKTUZjcTljMU85UjJLbUdNWmxHZGExeGNOWVY4czRKeEZkcG1oRC00NWR5UFRITzN2cGtvSDE1dS16TjV6UFFYTTFNWGxGS1BpU0hBMVVWV2stQ014eXdoRUhwbWs4SFNxVlNqZ0tlZWRMU3RreTVKVkdzdjc5bkY5enRzQ212OUFoVDNaX1NLbUZfdkwxcjFDWWk0RHBmUm9kUDVmbGw1XzJaeERHYlcxZGlsOUowdHFvbEFYZC11cnlvbUZoTktsWG0xTUl1dWlMbU04WWhYekRydnJsMFd3?oc=5",
-      "published_at": "2026-12-22T09:25:00",
+      "published_at": "2026-12-22T08:00:00",
       "snippet": "Grab rides, deliveries in Singapore to cost more from January 2027 as platform and partner fee goes up&nbsp;&nbsp;The Star",
       "source": "The Star",
       "category": "Singapore P2P",
@@ -321,12 +347,25 @@
     },
     {
       "title": "Grab rides, deliveries to cost more from January 2027 as platform and partner fee goes up",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEJMX3ZMQ2tPQ3lILXlnWmRkR0xLaG5OY3J2Wlp0QnpaUUlVcVVtX1UyQk5aa254VUtGWVBOdll5VU9RdFZrSGlmTmI1SlJ2bmVuRzlIYUM4dWF2OVB5d3BSNFo4cmtlUWVRNTZWdUFwSkJjUFVnN1pyRFpVQ2JCSTBSeGVnRWIzNGZfRFdmWTRVbDZPZTJr?oc=5",
-      "published_at": "2026-12-22T08:38:00",
-      "snippet": "Grab rides, deliveries to cost more from January 2027 as platform and partner fee goes up&nbsp;&nbsp;The Straits Times",
-      "source": "The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83T1dUZmZaSXI3OXp0WkcwN3JGRkVycFhBSlJRUC1aRkNxZWE0RzJ2LXZsN2JrX3BDQUtKaFBoNk10cUFHbjROb09Zb1JkdGI5enB3OGZXTklmRXBuSXp1RjN5V1QwVkxIMUFfcVo5dk1NS2hCSjdjVGtMREk?oc=5",
+      "published_at": "2026-12-22T08:00:00",
+      "snippet": "Grab rides, deliveries to cost more from January 2027 as platform and partner fee goes up&nbsp;&nbsp;Yahoo News Singapore",
+      "source": "Yahoo News Singapore",
       "category": "Singapore P2P",
-      "ai_summary": "Grab rides, deliveries to cost more from January 2027 as platform and partner fee goes up&nbsp;&nbsp;The Straits Times",
+      "ai_summary": "Grab rides, deliveries to cost more from January 2027 as platform and partner fee goes up&nbsp;&nbsp;Yahoo News Singapore",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GUTVUSG1fbjE5MmgxUGgwNm1aQzltQk9RTGJvV1drenM4VHc1NlB3WUpyaFFSVGdpWW96VjNWZThydFlabGJ4TjlHcGc0b1ZHSG1LUXFkSXJ5elo0cEo4bU4wS0JvQ1hTNGg3dDNjUF9tTEQ0M2c?oc=5",
+      "published_at": "2026-12-22T08:00:00",
+      "snippet": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027&nbsp;&nbsp;BigGo Finance",
+      "source": "BigGo Finance",
+      "category": "Singapore P2P",
+      "ai_summary": "Grab to Lift Platform Fees in Singapore From Jan 1, 2027&nbsp;&nbsp;BigGo Finance",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -374,24 +413,11 @@
     {
       "title": "Should you tip Uber or Lyft? What Triangle drivers expect from riders. (Video)",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55end4bHZiclhGX3NsbW9jcXYyeXpieVI5M0I2eTAxamdkcGVWM3ZQN3dpVnIyLUhpOTRCXzdPQUh1UXZLNXk1cG10NW9EcGczaGFMYzJnUmZZdnd6LXlkWTRaSjdfRGRDa2p0UllB?oc=5",
-      "published_at": "2026-12-18T16:53:18",
+      "published_at": "2026-12-18T08:00:00",
       "snippet": "Should you tip Uber or Lyft? What Triangle drivers expect from riders. (Video)&nbsp;&nbsp;Raleigh News & Observer",
       "source": "Raleigh News & Observer",
       "category": "Global P2P",
       "ai_summary": "Should you tip Uber or Lyft? What Triangle drivers expect from riders. (Video)&nbsp;&nbsp;Raleigh News & Observer",
-      "sentiment": "Neutral",
-      "tags": [
-        "Labor Elasticity"
-      ]
-    },
-    {
-      "title": "Are you paying extra fees when you take Uber or Lyft in DC?",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsTFdhN3hEdGN1ajJOVUlhYUNTNVpLVVI1M2pRX05DYkZMbjQ0QnJ4N2ZXQ1VfTGNyNEVRa2c5Y3NvWTcwSHZlUERxd2JwQ0ZSaVN0cDVyeGhvNXBLRmc?oc=5",
-      "published_at": "2026-12-17T18:49:06",
-      "snippet": "Are you paying extra fees when you take Uber or Lyft in DC?&nbsp;&nbsp;USA Today",
-      "source": "USA Today",
-      "category": "Global P2P",
-      "ai_summary": "Are you paying extra fees when you take Uber or Lyft in DC?&nbsp;&nbsp;USA Today",
       "sentiment": "Neutral",
       "tags": [
         "Labor Elasticity"
@@ -418,19 +444,6 @@
       "source": "The Points Guy",
       "category": "Global P2P",
       "ai_summary": "Should I take Uber or a Taxi from MIA to South Beach?&nbsp;&nbsp;The Points Guy",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Where To Find The Best Pizza In Singapore",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RN0JleHNaNGhRNlJJZTA0NmZjeVB1UUlYZnAzeHFINjVPN2N6cE1GQjl5RFRnM3lrcGZoQjZPWlJIN1RJOVRIS3UtNjEwOHNfQmM3dS1VbzFvMzQ3dDA3ZG9OWFotYjJXcUgxRVFNTDNIc3lTOHYxSEs2eXdhQW8?oc=5",
-      "published_at": "2026-12-17T08:00:00",
-      "snippet": "Where To Find The Best Pizza In Singapore&nbsp;&nbsp;Urban List",
-      "source": "Urban List",
-      "category": "Singapore P2P",
-      "ai_summary": "Where To Find The Best Pizza In Singapore&nbsp;&nbsp;Urban List",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -470,19 +483,6 @@
       "source": "Kalkine",
       "category": "Global P2P",
       "ai_summary": "Does Aveanna Healthcare (NASDAQ:AVAH), Lyft (NASDAQ:LYFT) or Expedia Group (NASDAQ:EXPE) Show the Most Durable Returns Among Services and Travel Quality Names?&nbsp;&nbsp;Kalkine",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Taxi Apps in Egypt (2026): Uber, inDrive, Careem and Others Compared",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42U2tORm9VcWRhYjhhRWpGRWlhc0J2MmwwNnZCQkNMbWdqM2pXR1pwNHF4ekt4R3NoeTg0VUdZZVhJdHgzVkNjbGJLTXRrRlpGYTBHa3psTUV1dmNFZEhYYg?oc=5",
-      "published_at": "2026-12-16T08:00:00",
-      "snippet": "Taxi Apps in Egypt (2026): Uber, inDrive, Careem and Others Compared&nbsp;&nbsp;Digital Boom",
-      "source": "Digital Boom",
-      "category": "Global P2P",
-      "ai_summary": "Taxi Apps in Egypt (2026): Uber, inDrive, Careem and Others Compared&nbsp;&nbsp;Digital Boom",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -567,20 +567,6 @@
       ]
     },
     {
-      "title": "Rideshare Accident Lawyer: Uber and Lyft Insurance Periods",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LMXRnRU5BamdCVmpYd0NkYTVTN19rNmJKZGhNR3VzYzlUeVI5MVp3Sk0wS012R2JLNE1IYzd2NjN2U0pPbFZHdUNVRGs4d25QdFV3a0tnS1JlSEtQcmRyVDJmNA?oc=5",
-      "published_at": "2026-12-09T21:31:37",
-      "snippet": "Rideshare Accident Lawyer: Uber and Lyft Insurance Periods&nbsp;&nbsp;Beverly Law",
-      "source": "Beverly Law",
-      "category": "Global P2P",
-      "ai_summary": "Rideshare Accident Lawyer: Uber and Lyft Insurance Periods&nbsp;&nbsp;Beverly Law",
-      "sentiment": "Negative",
-      "tags": [
-        "Regulation",
-        "Electrification"
-      ]
-    },
-    {
       "title": "BTS concerts in Singapore: Grab to offer free shuttle buses and ride discounts on all four nights",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNkx3RzVvTXVnSXJFOEhlc284OUNTbWZiSFYxY2owcEdJck55Um5teElMdkNYemdDYmZQTWczdGxUSGVoOVpTNE5aTzZta2U2M0poT3JTOWtnektoajRLbGsxc1dxZDYta0IwTzdIQ1NzanY2d29qV0VteWc4WU1zWlUzRGlpa3Q4YUptd1ZMSjlNajkzRzVIMGFMS245NHp4TzhpVmJfTGxCOGxGTlE1cmEzOWEtajd3bjVvVQ?oc=5",
       "published_at": "2026-12-09T08:00:00",
@@ -650,10 +636,10 @@
       "title": "Where Bikeshare Is Headed Next",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNTVPVFhyYS1HUVBhNDlUTUlqTy1ldlZVZVN4M2RyYTdRTnJRVEZVNUhsUG02QWRIQXl0bFhxbXU5NnJDSG0xT2p0dHR1SGxuZmpIZUp1bFJnQUp4U29kQWhIV2p1MFlJaFZmVURYSEFuZWsyUHIwRW0wd25yRlU1TkQzY3hWM1ZVWmRLd2NJWlF1TmJBRUN2VERsR2R0R29wSWpRR0Z6WWhmNTA0VUVoTENuWk9YR2Vq?oc=5",
       "published_at": "2026-12-09T08:00:00",
-      "snippet": "Where Bikeshare Is Headed Next&nbsp;&nbsp;Bloomberg.com",
-      "source": "Bloomberg.com",
+      "snippet": "Where Bikeshare Is Headed Next&nbsp;&nbsp;Bloomberg",
+      "source": "Bloomberg",
       "category": "Global P2P",
-      "ai_summary": "Where Bikeshare Is Headed Next&nbsp;&nbsp;Bloomberg.com",
+      "ai_summary": "Where Bikeshare Is Headed Next&nbsp;&nbsp;Bloomberg",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -706,32 +692,6 @@
       "source": "联合早报",
       "category": "Singapore P2P",
       "ai_summary": "SBS Transit CEO Jeffrey Sim to double as ComfortDelGro’s Group Chief Public Transport Officer from next year&nbsp;&nbsp;联合早报",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVTRpMWQ4VFBlTVR2TjdReHZrYjRwdEJyQzdjMzhXOGxrMDIzRjBPdmFzekU0UUxEREprM21VYm5GMkpjbkJMcmRCUkpjeXlELXNaS0pORzNTVVZxQzNKSmo0bE0td2w2SjBF?oc=5",
-      "published_at": "2026-12-08T08:00:00",
-      "snippet": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "SBS Transit names Tommy Tan group COO; CEO Jeffrey Sim takes on wider ComfortDelGro role&nbsp;&nbsp;AsiaOne.com",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Stocks to watch: IHH Healthcare, ComfortDelGro, SBS Transit, Elite UK Reit, ESR-Reit, Mapletree Industrial Trust",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVDhDQkE1d3Eza3poLWRnYlo5QmkzaUJuMjRMRVFaTWlibEswMDVoNjQyT0ViZ2poUDU1RkZ5WWxKNVpiQWNrWGFWVW5GNkRFaFZqRVhab01fcFRtMW56bjdqQkdGZmZEY2E5SWRGbkk0dWFMU3hRTXJaMURkUFFyaXhmQjhWQWl3SzNhbzM1U1ZuVWVVV1R5MzVsRnh3SzJlclVFTXVTbDg3Y3ZWcC1Od2RqTXg0SlljV0l1Qm5WT0h5OTZmZThXOTRQUzFoX0pCWTFDc21rdUFVVk9VU1h4SVhR?oc=5",
-      "published_at": "2026-12-08T08:00:00",
-      "snippet": "Stocks to watch: IHH Healthcare, ComfortDelGro, SBS Transit, Elite UK Reit, ESR-Reit, Mapletree Industrial Trust&nbsp;&nbsp;The Business Times",
-      "source": "The Business Times",
-      "category": "Singapore P2P",
-      "ai_summary": "Stocks to watch: IHH Healthcare, ComfortDelGro, SBS Transit, Elite UK Reit, ESR-Reit, Mapletree Industrial Trust&nbsp;&nbsp;The Business Times",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -836,32 +796,6 @@
       }
     },
     {
-      "title": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc1lfNXE4eXVqelpHWW1QWUpRZDVXRHpQSzgtcUFfRTctVEZnRUN2VnIwb0FnZmFETzRJeEhCUnBFOEdTajRUcVh3NDVDNWhkTlZVYlRwN1d3cEZRdXc3cDFTVW9XV2pCMmVFa05DblNybEZXdEw3QklQVVNLZWRoa3pvTVYydw?oc=5",
-      "published_at": "2026-12-03T08:00:00",
-      "snippet": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;Yahoo News Singapore",
-      "source": "Yahoo News Singapore",
-      "category": "Singapore P2P",
-      "ai_summary": "ComfortDelGro rolls out pet-friendly rides, giving pet owners more options&nbsp;&nbsp;Yahoo News Singapore",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "New York City is preparing to put Lyft’s Citi Bike contract out to bid",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVGN1MTJCYzQ5NlNZRDc3aWVVaE0tQ3JNUEo1WG55c1ZXN2p5c05iRFgtUmxzZ2p0a3o3Q0V6UDRfaUZoYTlNeFZUWC10S1otZnBzNWdia3d5dFZuMjBJT3RfUWl4S3I3d2U3WjY4U3VCa2g3UUNRSWZYTnBsM0RuamNWLUw2M2tfQUpJ?oc=5",
-      "published_at": "2026-12-03T08:00:00",
-      "snippet": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
-      "source": "Crain's New York Business",
-      "category": "Global P2P",
-      "ai_summary": "New York City is preparing to put Lyft’s Citi Bike contract out to bid&nbsp;&nbsp;Crain's New York Business",
-      "sentiment": "Neutral",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
       "title": "ABQ RIDE Connect now offers free Uber or Lyft rides if wait time is high",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3YxOU1RYmtUNU9XaDhSc2tqdkZhekRSN29sRG5aVkgyT3lKZWxGY1k1b1N3dmp5WHFyWTFxbTUzQWY2azdBVTM5ZDZuODJmaUI0RkxwSEtPU1hxbkMwSEJacnJNdDc3UUlNTkhhYi1JSXJqZGdzcjdySW1NMUFQRDVtT1BVZVJUOWl5MXpBdUQyNjc1cnVaR2hTUDhBMFN6cUd4bTVzbzZTNHhxN0E?oc=5",
       "published_at": "2026-12-03T08:00:00",
@@ -921,13 +855,13 @@
       ]
     },
     {
-      "title": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV3B0VmtoV0tkdjJDZWVtVXdMTjBxak12bVRyM0V6aUhHcWE0Z3hTMklVeVVhWkF3RFluZzQ3bnlkdGM2MkRxajhhN3F1S0NnS3ViOGU1ZDVJRDRQU1NKMXQ0MkZhbklWS0xneFcxU2JKZFZCSEpqa0RjdWNLZVhXV2ZadWhWX28zS3M4bDZFOWV0N0Q1?oc=5",
+      "title": "Private-hire operators hold back on pacts against unilateral pay changes for drivers",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0RUV1QzTXItODRfM3RuamxqWmpsMExDS0pFWUJUYlJETHNRTWVhZkFOaXdLSTV4M0Z0R0ZydzhBMWlmXzFKQjZrSE50Q0c0djBLd2VTZWc0MWVFT1YwT2JTbFQyTWhVVzBpbmFlLTA3bU1mLV9jaHI3cGRWZURGN0RxR3JIWVdWckp5VWVJbXM5SVhZQ01OTUE0NUlTMWFtOHFWQTNIWWNXMDFaQldjR3JnVjN4aXZuVlFmOA?oc=5",
       "published_at": "2026-12-02T08:00:00",
-      "snippet": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
+      "snippet": "Private-hire operators hold back on pacts against unilateral pay changes for drivers&nbsp;&nbsp;The Business Times",
+      "source": "The Business Times",
       "category": "Singapore P2P",
-      "ai_summary": "'We have bills to pay': Frustrated Grab drivers crowd Tampines hub over payout delays before wallet refunds&nbsp;&nbsp;AsiaOne.com",
+      "ai_summary": "Private-hire operators hold back on pacts against unilateral pay changes for drivers&nbsp;&nbsp;The Business Times",
       "sentiment": "Neutral",
       "tags": [
         "Labor Elasticity"
@@ -974,33 +908,6 @@
       ]
     },
     {
-      "title": "Grab, SUTD & IMDA launch practical AI training for SMEs",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRk9QUE5RQjJEaUV1TXpRN3E1UUdvREx1cTREcDY2cVFrS21jRTZHcDNCQjRJSWsyVnp6eHloZDNBZ0xERi1tNlNYc3lXUHdUTFNRNkhncGhfZFpqeldQOVUwLUNMcHB6UFltb1A0dkx2TWIxRG5rRmxGZ0JWd29IQ3NIMTlVS2Fmdy1jSFgybE1yaE1tWXIySXFFdjFqYkVweG5WckNLV0pSaFJIY1lmRXByN1RRcFEzdzVObzIzd2lPYUN6NktiRm9aOVZ3a0hYUmcwSUt1U09abXVMbHpSOEtXYmhIclNPM3poOQ?oc=5",
-      "published_at": "2026-11-30T08:00:00",
-      "snippet": "Grab, SUTD & IMDA launch practical AI training for SMEs&nbsp;&nbsp;Grab",
-      "source": "Grab",
-      "category": "Singapore P2P",
-      "ai_summary": "Grab, SUTD & IMDA launch practical AI training for SMEs&nbsp;&nbsp;Grab",
-      "sentiment": "Positive",
-      "tags": [
-        "Shared Mobility"
-      ]
-    },
-    {
-      "title": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0FKV2pRNnBSUGp2aFZTcHROc0xOcU9NSTdaVDB2ZmJpWW90emR4b3JsSUZNZkh3cnNZSGxlR1BnekJ6R0x1Y1hsakRkeWU2NzFhc1ZlbzYwSjluSVlHUmFvaFJzRlFVbmlnVjNSRFhMa1ZkOXROQjJiNExGaDU5RnJpXzEtcmVha2ZHVy02cm9QOFlKQWJyRlJ3bmwyc0JhUTFoX1hXZkVDcUdJMk1lb2EtSmRUdTBqcnJ4Rmt2RFFSS2lTeEJUdWtPVUZEZw?oc=5",
-      "published_at": "2026-11-30T08:00:00",
-      "snippet": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace&nbsp;&nbsp;The Business Times",
-      "source": "The Business Times",
-      "category": "Singapore P2P",
-      "ai_summary": "Stocks to watch: CapitaLand Investment, Thai Beverage, ComfortDelGro, AEM, A-Sonic Aerospace&nbsp;&nbsp;The Business Times",
-      "sentiment": "Neutral",
-      "tags": [
-        "Regulation",
-        "Electrification"
-      ]
-    },
-    {
       "title": "Turo vs. Traditional Car Rentals: The Pros and Cons of Booking",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wQVpvTmlJWDB1NlFwcmFTNnZTaDdDcnF6bW1KNVV0UGNxeFYyaVZlLWlJaEtBTkJaeVFFUjNCVzZRUlBXZVUwMWtxS0ZuT2xpUWl6OFNmNzZaaEtKcHNNTWViTXJfSnRSQkE?oc=5",
       "published_at": "2026-11-30T08:00:00",
@@ -1008,6 +915,19 @@
       "source": "NerdWallet",
       "category": "Global P2P",
       "ai_summary": "Turo vs. Traditional Car Rentals: The Pros and Cons of Booking&nbsp;&nbsp;NerdWallet",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTRJdVBEQ2NRUnlueVVocDVINjQzRHhIMEc3ZG5sWldZeWxEX3NwZ0k3TlZINTZzRjVVeDQwdmdJZnZfSGcycnloTTQ2WnpLT2o5NmpkUE1PbExtSFdSTUNEZUFvMnBoVUpFRFlCLTRmd1A1dVU2czBvSExuWEtxaXg5QmlGN2o0YUlHYVFFZFpHMWFlVXhqUHA3VkVhQ2Ex?oc=5",
+      "published_at": "2026-11-30T08:00:00",
+      "snippet": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
+      "category": "Global P2P",
+      "ai_summary": "The Zacks Analyst Blog Highlights Uber, Lyft and Grab&nbsp;&nbsp;Yahoo Finance",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
@@ -1080,13 +1000,91 @@
       ]
     },
     {
-      "title": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdlpHM1pORHpmUmdXTHRLOEFhaDUtbzVTZzRXZHE5dmViRkNkT1BPVlZXemVzN1NDSTFieTFuZ3RXS1hVMmRubXBndUdFVFlvNUJxY0dZMmdacXU1ZGZDNmxCbTVZXzlUU2FET1owNmVGcUhfQmVCYmN3?oc=5",
+      "title": "How to get a $15 voucher for an Uber or Lyft ride in CT this holiday season",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR2Y3cEdBWVZhbTZUQUpTOGFFeTQ4X2cxZ0E2RkJTQ2c1OTRLbDJ5WW01SUl3NjdHVTFBUkxub3E0X2RyV3d0T1RqX1kzYkJORm1OUlRZdmxlaXkwMDBuWWZUQ0VFRXh0YzRpWk90ODJ1YnVMMHcxMnRTWEpvZFU0ZWlvd0hoQlJCRTBWMzR6cFRlNm1Pd1VJVmxmN3NoaUhE?oc=5",
       "published_at": "2026-11-24T08:00:00",
-      "snippet": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News&nbsp;&nbsp;AsiaOne.com",
-      "source": "AsiaOne.com",
-      "category": "Singapore P2P",
-      "ai_summary": "Car-sharing operators Car Lite, GetGo and Tribecar receive CASE accreditation , Singapore News&nbsp;&nbsp;AsiaOne.com",
+      "snippet": "How to get a $15 voucher for an Uber or Lyft ride in CT this holiday season&nbsp;&nbsp;Greenwich Time",
+      "source": "Greenwich Time",
+      "category": "Global P2P",
+      "ai_summary": "How to get a $15 voucher for an Uber or Lyft ride in CT this holiday season&nbsp;&nbsp;Greenwich Time",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "CT Launches $15 Uber, Lyft Credits: How To Get Yours",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWZDOUNKMW5OQ2FsbU5QZkhxT1VUWTY4T0lSbzViLWJYZ3VzWVlQcXI4S01QdkdCcWJaeFAxQThYcmxhb0xVNHhibVNBSjJvcjUya1JBMXZ0cDI0bnRBQzM1bFRmSnFyREVvdFh3UWIxdW9abHRwNWpvekNtdUQwTmN3cU85NURUeWM2djNyUQ?oc=5",
+      "published_at": "2026-11-23T08:00:00",
+      "snippet": "CT Launches $15 Uber, Lyft Credits: How To Get Yours&nbsp;&nbsp;Patch",
+      "source": "Patch",
+      "category": "Global P2P",
+      "ai_summary": "CT Launches $15 Uber, Lyft Credits: How To Get Yours&nbsp;&nbsp;Patch",
+      "sentiment": "Positive",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Uber Or DiDi: Which Stock Keeps More Cash?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3liMkJyNVh0MXBkb2x5c1RqcDRMRWlScDBGRm5Xa09JMGxNaktuNF9kV3JkQ3BHUHpDNURhWFZlYWJLVnJ0NE91cnpDX3B5UlgyMmVVRFBqU2tDb253R3c5eFFLdjBtaDFKOHhPQlpfTU5kNm1NanpjdENmLWxqVkgzdFBKVjA4REFVSm5XYzFkSXluWUxIbmt6YmZPckVsMXB5Sg?oc=5",
+      "published_at": "2026-11-23T08:00:00",
+      "snippet": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "source": "Trefis",
+      "category": "Global P2P",
+      "ai_summary": "Uber Or DiDi: Which Stock Keeps More Cash?&nbsp;&nbsp;Trefis",
+      "sentiment": "Neutral",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRSm9yM0Examlad1BrOXlkZll2NWM0OG11bXdPMndUMlNTYlpuaVJwWkJ1bGhrYjM2YlRlcTZVRHpKX3diUW1IZXpzdTNpREZnQ0VRWGg2WFN6M0JBaVFWNUJiVUdMbmFtZ2lr?oc=5",
+      "published_at": "2026-11-22T08:00:00",
+      "snippet": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip&nbsp;&nbsp;Money Crashers",
+      "source": "Money Crashers",
+      "category": "Global P2P",
+      "ai_summary": "Driving for Uber or Lyft – Add Rideshare Coverage Before Your First Trip&nbsp;&nbsp;Money Crashers",
+      "sentiment": "Negative",
+      "tags": [
+        "Shared Mobility"
+      ]
+    },
+    {
+      "title": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMDJPaHRXYjhiaWsyRUJuY2s3c1ZXcGQzdzNpRkJxdzB4cWxjSFoyaGNhNC1DYTVlWkRWTWdLMXVZUFkxZDJRazhDeGJYM3pCQ2ZFLUw0eTFyYlA4OTVPQWkxZHBlR0pCLUk1RGRNNWJkR19IaUl0Z0RGVEw1anU3S19aemhVWFdLcklTRngzY01ubTdyRnluYmRVdnBEeDBHVzNPNDc4XzN0RXI5SlBQSTQ3cTd2ZjM3QUszZ01RMnFsNjdveE9uWksya25YYU3SAdcBQVVfeXFMUElQakJCSnpZOFdhd0FaOVV2ZGpGcGR1UHgyaUpUUkdEYURfOThURm9jUEFlWks2RHBIVmU3MUw4MUZIQjd3Y0o5M2wwTVFoNlg5ZnZIVVNPc0p6UVd4UGNOUmRQbGpnQnppQnd0SHB0WTlPZXdZQ3VMeGFaVy1ncmhOZlpEOGp0cmp4TUlPN1VVcjJVMFN6ejJWRnZiNGd3RU1qeTEzS1hTNW56eFFzVGtQOGd5NVBIV28yVURXbVc2ZjZOdXBYNWJ0T0hnM1pITU1WV1ZNSTQ?oc=5",
+      "published_at": "2026-11-20T08:00:00",
+      "snippet": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays&nbsp;&nbsp;NBC Connecticut",
+      "source": "NBC Connecticut",
+      "category": "Global P2P",
+      "ai_summary": "Connecticut offers $15 Uber, Lyft credits to prevent impaired driving during holidays&nbsp;&nbsp;NBC Connecticut",
+      "sentiment": "Neutral",
+      "tags": [
+        "Electrification"
+      ]
+    },
+    {
+      "title": "Advancing US economic mobility in the age of AI",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEhpWVZzZkVVa1VpWENQME5GMVVmaUI5a2xMYWZsZy1NX3NuY3g4V3ZzTllQM3VpMVJGQk83MW81SVo2NHZRcUltd1VMQ2pPNzBSZWlpcUNWbGd0YmNEMWNZeGU3dTd5N3JodUxtaGI5a2tEUmJqRmVYeGdWVEpDUHdQSGFZSE52di0xRXRyTFdzMjAyN1VJbkNmVG1nU0VIY1VHUm5mdFlkdEc1b2tEZlBJR1o2TzVG?oc=5",
+      "published_at": "2026-11-20T08:00:00",
+      "snippet": "Advancing US economic mobility in the age of AI&nbsp;&nbsp;McKinsey & Company",
+      "source": "McKinsey & Company",
+      "category": "Consulting Opinions",
+      "ai_summary": "Advancing US economic mobility in the age of AI&nbsp;&nbsp;McKinsey & Company",
+      "sentiment": "Neutral",
+      "tags": [
+        "Strategy"
+      ]
+    },
+    {
+      "title": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3A5bXdVUWJjd000bDRvQVVBbmJvNmtMMk9Rejc1ZlRpWmktWENKRlZRbmhTXzJTS0x6TGNFZkZpTU5kcWxFaDVvV1p5azVhZHpKRGp0NjVtTTlmY0tMcGpaMWk2d1VLWFBSc0swSEFkU0tqenhtektHSkJwUjVWajlJczRpWlFNLTd4emhDX0JNclUyRjZXbjV4SVhHNzFpdHdVOW5BZ0NrZw?oc=5",
+      "published_at": "2026-11-19T08:00:00",
+      "snippet": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?&nbsp;&nbsp;Zacks Investment Research",
+      "source": "Zacks Investment Research",
+      "category": "Global P2P",
+      "ai_summary": "UBER or LYFT: Which Stock Looks Stronger After Q3 Earnings Results?&nbsp;&nbsp;Zacks Investment Research",
       "sentiment": "Neutral",
       "tags": [
         "Shared Mobility"
